@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:04:17Z",
+  "generated_at": "2026-12-27T15:25:00Z",
   "update_interval_minutes": 20,
   "sources": [
     {
@@ -34,6 +34,30 @@
       "priority_split": 0,
       "articles": [
         {
+          "id": "75e28b4d8a10",
+          "source_id": "tv4-ekonomi",
+          "source_name": "TV4 Ekonomi",
+          "provider": "TV4",
+          "category": "Ekonomi",
+          "surface": "video",
+          "source_kind": "video",
+          "title": "Återstart av Ringhals 3 försenas",
+          "summary": "Nyheter från TV4: Återstart av Ringhals 3 försenas",
+          "body_text": "Ringhals 3 och 4 i Varberg, Halland. Arkivbild. Återstarten av reaktor 3 vid Ringhals kärnkraftverk blir försenad, rapporterar Hallands Nyheter. Reaktorn har stått stilla sedan i början av maj på grund av underhåll. Planerat datum för återstart var den 28 december, men uppstarten har blivit fördröjd och sker i stället den 30 december. Anläggningen har stått still under ett antal månader och det gör att det är mycket tester som ska göras. Så det tar lite längre tid än beräknat helt enkelt, säger Anna Collin, presschef på Ringhals, till tidningen.",
+          "url": "https://www.tv4.se/artikel/tt-261227-ringhals1-f8c31f3a/aterstart-av-ringhals-3-forsenas",
+          "image_url": "https://images.ctfassets.net/4y9sz8tapgok/tt-sdlCIq5b8_qUTI/568257c2f41ea6d23764dacf69242e94/Ringhals_3_och_4_i_Varberg__Halland._Arkivbild.",
+          "published_at": "2026-12-27T12:20:09Z",
+          "embed_url": "https://www.tv4.se/artikel/tt-261227-ringhals1-f8c31f3a/aterstart-av-ringhals-3-forsenas",
+          "play_mode": "page_iframe",
+          "article_type": "video",
+          "tags": [
+            "Ekonomi",
+            "TV4"
+          ],
+          "is_live": false,
+          "sort_order": 0
+        },
+        {
           "id": "ce38840500c7",
           "source_id": "tv4-ekonomi",
           "source_name": "TV4 Ekonomi",
@@ -55,7 +79,7 @@
             "TV4"
           ],
           "is_live": false,
-          "sort_order": 0
+          "sort_order": 1
         },
         {
           "id": "e9b4871ab4b8",
@@ -79,7 +103,7 @@
             "TV4"
           ],
           "is_live": false,
-          "sort_order": 1
+          "sort_order": 2
         },
         {
           "id": "1796b18d48e7",
@@ -103,7 +127,7 @@
             "TV4"
           ],
           "is_live": false,
-          "sort_order": 2
+          "sort_order": 3
         },
         {
           "id": "70d46d87693a",
@@ -120,30 +144,6 @@
           "image_url": "https://images.ctfassets.net/4y9sz8tapgok/tt-sdl2j5peAu4w5c/40260dd228dfef6de9f5b17ec15d52d3/Proffsens_borsprognoser_for_2027_pekar_uppat._Men_riskerna_for_nya_bakslag_fran_krigseffekter__handelskonflikter_och_rantechock.",
           "published_at": "2026-12-25T09:14:06Z",
           "embed_url": "https://www.tv4.se/artikel/tt-261225-borsaret1-501d02e2/proffsen-tror-pa-nya-borsrekord",
-          "play_mode": "page_iframe",
-          "article_type": "video",
-          "tags": [
-            "Ekonomi",
-            "TV4"
-          ],
-          "is_live": false,
-          "sort_order": 3
-        },
-        {
-          "id": "e13d196292a8",
-          "source_id": "tv4-ekonomi",
-          "source_name": "TV4 Ekonomi",
-          "provider": "TV4",
-          "category": "Ekonomi",
-          "surface": "video",
-          "source_kind": "video",
-          "title": "Fallande börser i Asien",
-          "summary": "Nyheter från TV4: Fallande börser i Asien",
-          "body_text": "I fredags 05:01 ・ Uppdaterad: I fredags 05:01 Börshandeln i Asien dalar under juldagen. Bland annat backar Tokyobörsen. Börserna i Kina ser ut att avsluta veckans sista handelsdag tydligt på minus. Shenzhen står kring lunch på minus 1,1 procent, medan börsen i Shanghai backar med 0,4 procent. Hongkongbaserade Hang Seng håller helgstängt. Även Kospi i Sydkorea är stängd. I Tokyo backar Nikkei 225 med 0,5 procent och Topix tappar 0,2 procent. Tidigare i veckan rusade fordonsföretaget Nissan efter uppgifter om samarbete med Toyota, men sedan dess har aktien fallit tillbaka något. Under fredagen står den på minus 2,2 procent.",
-          "url": "https://www.tv4.se/artikel/tt-261225-marknaden1-4606084f/fallande-borser-i-asien",
-          "image_url": "https://images.ctfassets.net/4y9sz8tapgok/tt-sdl1LMv8SipcYo/44092706cc9abb214161bb596b074f0f/Tokyoborsen_tappar._Arkivbild.",
-          "published_at": "2026-12-25T04:01:07Z",
-          "embed_url": "https://www.tv4.se/artikel/tt-261225-marknaden1-4606084f/fallande-borser-i-asien",
           "play_mode": "page_iframe",
           "article_type": "video",
           "tags": [
@@ -1697,20 +1697,20 @@
           "sort_order": 0
         },
         {
-          "id": "6e5a2918c6b8",
+          "id": "e62f1e9a1abb",
           "source_id": "fox-news",
           "source_name": "Fox News",
           "provider": "Amerikansk media",
           "category": "USA",
           "surface": "video",
           "source_kind": "video",
-          "title": "St Paul brings Christianity to the world at large, ‘The Saints’ executive producer explains | Fox News Video",
-          "summary": "‘The Saints’ executive producer Matti Leshem discusses the latest episodes of FOX Nation’s ‘The Saints’ on ‘Saturday in America.’",
-          "body_text": "‘The Saints’ executive producer Matti Leshem discusses the latest episodes of FOX Nation’s ‘The Saints’ on ‘Saturday in America.’",
-          "url": "https://www.foxnews.com/video/6410204424112",
-          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/246f6b80-6b24-4a67-add3-72c88aed06b7/33fac3fa-01f3-453e-967e-b0cb12c3a66d/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-          "published_at": "2026-12-26T21:41:28Z",
-          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410204424112",
+          "title": "NYC subway crime surge sparks calls for school discipline reform | Fox News Video",
+          "summary": "Fox News contributor Kaylee McGhee White and FOX Business' Cheryl Casone discuss a surge in NYC subway crime involving juvenile suspects. They debate whether schools are doing enough to discipline students and the impact of lenient policies.",
+          "body_text": "Fox News contributor Kaylee McGhee White and FOX Business' Cheryl Casone discuss a surge in NYC subway crime involving juvenile suspects. They debate whether schools are doing enough to discipline students and the impact of lenient policies. Fox News contributor Kaylee McGhee White and FOX Business' Cheryl Casone discuss a surge in NYC subway crime involving juvenile suspects. The panel debates the consequences of school policies that protect offenders over victims. They also weigh in on how sideline drinking is on the rise at kids' sports games.",
+          "url": "https://www.foxnews.com/video/6410222062112",
+          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/dae7f082-58fa-4def-9ff6-fcd5f149c279/46a0760c-567b-4ed0-b7ef-0b5546f82e50/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+          "published_at": "2026-12-27T15:03:43Z",
+          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410222062112",
           "play_mode": "iframe",
           "article_type": "video",
           "tags": [
@@ -1720,6 +1720,131 @@
           ],
           "is_live": false,
           "sort_order": 1
+        },
+        {
+          "id": "70d5ff55e5fd",
+          "source_id": "fox-news",
+          "source_name": "Fox News",
+          "provider": "Amerikansk media",
+          "category": "USA",
+          "surface": "video",
+          "source_kind": "video",
+          "title": "Mike Pompeo warns Cuba's threats to the US are 'very real' | Fox News Video",
+          "summary": "Former Secretary of State Mike Pompeo joins 'Fox & Friends Weekend' to discuss the USS Hershel 'Woody' Williams spotted off Cuba's coast and recent airspace incidents reported by Finland.",
+          "body_text": "Former Secretary of State Mike Pompeo joins 'Fox & Friends Weekend' to discuss the USS Hershel 'Woody' Williams spotted off Cuba's coast and recent airspace incidents reported by Finland. Growing tensions in Cuba follow the spotting of a U.S. warship off the coast on Christmas Eve. Former Secretary of State Mike Pompeo discusses potential military contingencies and outlines strategic steps for the U.S. He also addresses recent airspace incidents in Finland, analyzing the broader security implications of suspected Russian incursions and regional defense pressures.",
+          "url": "https://www.foxnews.com/video/6410221947112",
+          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/ca2a55ed-d293-49c9-a9b9-cc6a192d57e9/9b8d80cc-2e94-4433-8bb2-2c4d0dcf8450/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+          "published_at": "2026-12-27T14:07:05Z",
+          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410221947112",
+          "play_mode": "iframe",
+          "article_type": "video",
+          "tags": [
+            "video, fox news, news videos, breaking news videos",
+            "USA",
+            "Amerikansk media"
+          ],
+          "is_live": false,
+          "sort_order": 2
+        },
+        {
+          "id": "52c199a27a09",
+          "source_id": "fox-news",
+          "source_name": "Fox News",
+          "provider": "Amerikansk media",
+          "category": "USA",
+          "surface": "video",
+          "source_kind": "video",
+          "title": "Jeweler warns of TikTok diamond auctions, urges buyers to verify sellers | Fox News Video",
+          "summary": "Jewelry entrepreneur Moshe Haimoff joins 'Fox & Friends Weekend' to discuss the rising popularity of lab-grown diamonds as he compares their cost, quality and composition to natural stones.",
+          "body_text": "Jewelry entrepreneur Moshe Haimoff joins 'Fox & Friends Weekend' to discuss the rising popularity of lab-grown diamonds as he compares their cost, quality and composition to natural stones. The Watch King NYC founding partner Moshe Haimoff explains why most of his diamond buyers are now choosing lab-grown stones. He also warns that diamond resale value has plunged and shares what shoppers should watch out for when buying gems online.",
+          "url": "https://www.foxnews.com/video/6410220002112",
+          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/1aca8499-b23a-4ae6-90f9-53c9e81eec0a/bb18b153-5892-4bd1-a234-826d5baeceb7/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+          "published_at": "2026-12-27T13:22:51Z",
+          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410220002112",
+          "play_mode": "iframe",
+          "article_type": "video",
+          "tags": [
+            "video, fox news, news videos, breaking news videos",
+            "USA",
+            "Amerikansk media"
+          ],
+          "is_live": false,
+          "sort_order": 3
+        },
+        {
+          "id": "3f7e0b6c115d",
+          "source_id": "fox-news",
+          "source_name": "Fox News",
+          "provider": "Amerikansk media",
+          "category": "USA",
+          "surface": "video",
+          "source_kind": "video",
+          "title": "Ilhan Omar probe expands as feds target citizenship, business records | Fox News Video",
+          "summary": "Fox News contributor Paul Mauro breaks down the expanding federal probe into Rep. Ilhan Omar. He also weighs in on a Loudoun County high school assault arrest involving a 21-year-old Afghan immigrant.",
+          "body_text": "Fox News contributor Paul Mauro breaks down the expanding federal probe into Rep. Ilhan Omar. He also weighs in on a Loudoun County high school assault arrest involving a 21-year-old Afghan immigrant. Fox News contributor Paul Mauro joins 'Fox & Friends Weekend' to discuss reports that federal investigators have subpoenaed records in the growing probe into Rep. Ilhan Omar's citizenship path and business ties. He also weighs in on a Loudoun County, Virginia, school brawl involving a 21-year-old Afghan immigrant who was allowed back despite district rules.",
+          "url": "https://www.foxnews.com/video/6410221035112",
+          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c2580d44-3c43-4957-8fa6-a6fa4448395f/ded13166-3566-4b10-90d7-f3c26eaa00aa/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+          "published_at": "2026-12-27T12:59:49Z",
+          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410221035112",
+          "play_mode": "iframe",
+          "article_type": "video",
+          "tags": [
+            "video, fox news, news videos, breaking news videos",
+            "USA",
+            "Amerikansk media"
+          ],
+          "is_live": false,
+          "sort_order": 4
+        },
+        {
+          "id": "69665ee1b99e",
+          "source_id": "fox-news",
+          "source_name": "Fox News",
+          "provider": "Amerikansk media",
+          "category": "USA",
+          "surface": "video",
+          "source_kind": "video",
+          "title": "New study warns of AI chatbot medical advice risks | Fox News Video",
+          "summary": "Emergency medicine physician Dr. Stephanie Widmer discusses a new study exposing the risks of relying on AI chatbots for medical advice when patients push back.",
+          "body_text": "Emergency medicine physician Dr. Stephanie Widmer discusses a new study exposing the risks of relying on AI chatbots for medical advice when patients push back. Emergency medicine physician Dr. Stephanie Widmer discusses a new study exposing the risks of relying on AI chatbots for medical advice when patients push back. She warns people to not rely on AI over seeking advice from a medical professional.",
+          "url": "https://www.foxnews.com/video/6410220746112",
+          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/856aa76e-ab51-44b3-99fa-724f14da926c/6cb1ec7e-20bc-46a0-88ec-fbd8243ac27d/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+          "published_at": "2026-12-27T12:55:45Z",
+          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410220746112",
+          "play_mode": "iframe",
+          "article_type": "video",
+          "tags": [
+            "video, fox news, news videos, breaking news videos",
+            "USA",
+            "Amerikansk media"
+          ],
+          "is_live": false,
+          "sort_order": 5
+        },
+        {
+          "id": "6e5a2918c6b8",
+          "source_id": "fox-news",
+          "source_name": "Fox News",
+          "provider": "Amerikansk media",
+          "category": "USA",
+          "surface": "video",
+          "source_kind": "video",
+          "title": "St Paul brings Christianity to the world at large, ‘The Saints’ executive producer explains | Fox News Video",
+          "summary": "‘The Saints’ executive producer Matti Leshem discusses the latest episodes of FOX Nation’s ‘The Saints’ on ‘Saturday in America.’",
+          "body_text": "‘The Saints’ executive producer Matti Leshem discusses the latest episodes of FOX Nation’s ‘The Saints’ on ‘Saturday in America.’ Taking a closer look at one of history’s most transformative figures, ‘The Saints’ executive producer Matti Leshem breaks down the latest installment of Martin Scorsese’s FOX Nation series, highlighting St. Paul’s pivotal role in carrying Christianity far beyond its early roots to a global audience.",
+          "url": "https://www.foxnews.com/video/6410204424112",
+          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/246f6b80-6b24-4a67-add3-72c88aed06b7/33fac3fa-01f3-453e-967e-b0cb12c3a66d/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+          "published_at": "2026-12-27T04:14:44Z",
+          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410204424112",
+          "play_mode": "iframe",
+          "article_type": "video",
+          "tags": [
+            "video, fox news, news videos, breaking news videos",
+            "USA",
+            "Amerikansk media"
+          ],
+          "is_live": false,
+          "sort_order": 6
         },
         {
           "id": "01a47ae6865f",
@@ -1744,7 +1869,7 @@
             "Amerikansk media"
           ],
           "is_live": false,
-          "sort_order": 2
+          "sort_order": 7
         },
         {
           "id": "16cdd8b28bf2",
@@ -1769,7 +1894,7 @@
             "Amerikansk media"
           ],
           "is_live": false,
-          "sort_order": 3
+          "sort_order": 8
         },
         {
           "id": "1217ad4e29a9",
@@ -1794,7 +1919,7 @@
             "Amerikansk media"
           ],
           "is_live": false,
-          "sort_order": 4
+          "sort_order": 9
         },
         {
           "id": "5bed632f0c7c",
@@ -1811,131 +1936,6 @@
           "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/f14aa3ee-a5ce-45c2-a9cc-6d66d0d89fc3/ff61a276-c3d2-4f0b-8797-a90c0c2c16dc/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
           "published_at": "2026-12-27T04:11:32Z",
           "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410213280112",
-          "play_mode": "iframe",
-          "article_type": "video",
-          "tags": [
-            "video, fox news, news videos, breaking news videos",
-            "USA",
-            "Amerikansk media"
-          ],
-          "is_live": false,
-          "sort_order": 5
-        },
-        {
-          "id": "edd21fa8eb8a",
-          "source_id": "fox-news",
-          "source_name": "Fox News",
-          "provider": "Amerikansk media",
-          "category": "USA",
-          "surface": "video",
-          "source_kind": "video",
-          "title": "‘Last Call’: A great story to tell the boys | Fox News Video",
-          "summary": "The ‘Fox News Saturday Night’ panel dishes on crime logs, congressional term limits and more.",
-          "body_text": "The ‘Fox News Saturday Night’ panel dishes on crime logs, congressional term limits and more. Fox News host Jimmy Failla and the ‘Fox News Saturday Night’ panel have their ‘Last Call’ and take a look at crime, ponder term limits for members of Congress and riff on a story about Failla’s son.",
-          "url": "https://www.foxnews.com/video/6410213625112",
-          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/36857c16-79ee-41ec-be35-e6920c583db3/ce5c378f-c636-437c-b958-a895147e5ac0/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-          "published_at": "2026-12-27T04:09:47Z",
-          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410213625112",
-          "play_mode": "iframe",
-          "article_type": "video",
-          "tags": [
-            "video, fox news, news videos, breaking news videos",
-            "USA",
-            "Amerikansk media"
-          ],
-          "is_live": false,
-          "sort_order": 6
-        },
-        {
-          "id": "c2b7df84470a",
-          "source_id": "fox-news",
-          "source_name": "Fox News",
-          "provider": "Amerikansk media",
-          "category": "USA",
-          "surface": "video",
-          "source_kind": "video",
-          "title": "Jim Caviezel: Some demons are so bad, you have to fast | Fox News Video",
-          "summary": "Actor Jim Caviezel discusses how fasting has helped him on his faith journey on ‘My View with Lara Trump.’",
-          "body_text": "Actor Jim Caviezel discusses how fasting has helped him on his faith journey on ‘My View with Lara Trump.’",
-          "url": "https://www.foxnews.com/video/6410213009112",
-          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/bbba1b20-3853-432a-affd-4027fe269095/77101deb-cbed-40eb-b7f9-27082b6de3de/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-          "published_at": "2026-12-27T03:59:37Z",
-          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410213009112",
-          "play_mode": "iframe",
-          "article_type": "video",
-          "tags": [
-            "video, fox news, news videos, breaking news videos",
-            "USA",
-            "Amerikansk media"
-          ],
-          "is_live": false,
-          "sort_order": 7
-        },
-        {
-          "id": "76de77b9cf38",
-          "source_id": "fox-news",
-          "source_name": "Fox News",
-          "provider": "Amerikansk media",
-          "category": "USA",
-          "surface": "video",
-          "source_kind": "video",
-          "title": "NBA star LaMelo Ball quietly covers fallen police chief's funeral expenses | Fox News Video",
-          "summary": "‘The Big Weekend Show’ co-host Tomi Lahren praises NBA star LaMelo Ball for wanting to do a good thing without seeking attention for it.",
-          "body_text": "‘The Big Weekend Show’ co-host Tomi Lahren praises NBA star LaMelo Ball for wanting to do a good thing without seeking attention for it.",
-          "url": "https://www.foxnews.com/video/6410209635112",
-          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/5b208cd3-dbe8-4652-b4b7-a40ab2718545/5b0b166f-7af9-4595-a45a-f156c938c21a/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-          "published_at": "2026-12-27T02:21:21Z",
-          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410209635112",
-          "play_mode": "iframe",
-          "article_type": "video",
-          "tags": [
-            "video, fox news, news videos, breaking news videos",
-            "USA",
-            "Amerikansk media"
-          ],
-          "is_live": false,
-          "sort_order": 8
-        },
-        {
-          "id": "60d32e49e104",
-          "source_id": "fox-news",
-          "source_name": "Fox News",
-          "provider": "Amerikansk media",
-          "category": "USA",
-          "surface": "video",
-          "source_kind": "video",
-          "title": "Rep Carlos Gimenez: We could be on the precipice of change in Cuba | Fox News Video",
-          "summary": "Rep. Carlos Gimenez, R-Fla., says he hopes Cuba will turn from an adversary to an ally on ‘The Big Weekend Show.’",
-          "body_text": "Rep. Carlos Gimenez, R-Fla., says he hopes Cuba will turn from an adversary to an ally on ‘The Big Weekend Show.’",
-          "url": "https://www.foxnews.com/video/6410210956112",
-          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/e75ccb48-b6f6-4264-ae79-87a632e8728f/e08b55ec-4211-4916-9d95-906a7d857e02/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-          "published_at": "2026-12-27T02:13:35Z",
-          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410210956112",
-          "play_mode": "iframe",
-          "article_type": "video",
-          "tags": [
-            "video, fox news, news videos, breaking news videos",
-            "USA",
-            "Amerikansk media"
-          ],
-          "is_live": false,
-          "sort_order": 9
-        },
-        {
-          "id": "3ff4b03e0f87",
-          "source_id": "fox-news",
-          "source_name": "Fox News",
-          "provider": "Amerikansk media",
-          "category": "USA",
-          "surface": "video",
-          "source_kind": "video",
-          "title": "Former NSA hacker talks Trump’s AI chip export bill, security risks | Fox News Video",
-          "summary": "Former NSA hacker David Kennedy joins 'The Big Weekend Show' to discuss the security risks of AI, analyzes President Donald Trump's AI chip export bill and more.",
-          "body_text": "Former NSA hacker David Kennedy joins 'The Big Weekend Show' to discuss the security risks of AI, analyzes President Donald Trump's AI chip export bill and more.",
-          "url": "https://www.foxnews.com/video/6410206023112",
-          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/a5699feb-e4f9-4239-b8d0-5528e54f32bc/76e21454-e71d-4117-8c3c-c2f95a7b7c13/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-          "published_at": "2026-12-26T23:56:00Z",
-          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410206023112",
           "play_mode": "iframe",
           "article_type": "video",
           "tags": [
@@ -2047,20 +2047,20 @@
           "sort_order": 14
         },
         {
-          "id": "d1526367005e",
+          "id": "83fe730ded21",
           "source_id": "fox-news",
           "source_name": "Fox News",
           "provider": "Amerikansk media",
           "category": "USA",
           "surface": "video",
           "source_kind": "video",
-          "title": "The Journal Editorial Report - Saturday, December 26 | Fox News Video",
-          "summary": "2026, Midterm Election, Economy, Foreign Policy, Artificial Intelligence, Supreme Court",
-          "body_text": "2026, Midterm Election, Economy, Foreign Policy, Artificial Intelligence, Supreme Court Paul Gigot discusses news, politics, society and finance.",
-          "url": "https://www.foxnews.com/video/6410204734112",
-          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/990505083001/a3253055-e686-4dd0-ba68-7d71d085db79/bcbdf758-d026-4ccf-8e26-0bf40208e677/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-          "published_at": "2026-12-26T21:59:09Z",
-          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410204734112",
+          "title": "Life, Liberty & Levin - Saturday, December 26 | Fox News Video",
+          "summary": "AG Todd Blanche, Article III Project, Mike Davis, Professor Jonathan Turley, Martha MacCallum book",
+          "body_text": "AG Todd Blanche, Article III Project, Mike Davis, Professor Jonathan Turley, Martha MacCallum book Life, Liberty & Levin explores the fundamental values and principles undergirding America.",
+          "url": "https://www.foxnews.com/video/6410216279112",
+          "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/990505083001/be4c136e-3d3b-4c01-af50-77c4ec41b4d3/ee2d141a-e44f-4911-8be6-050b139798ce/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+          "published_at": "2026-12-27T07:46:35Z",
+          "embed_url": "https://video.foxnews.com/v/video-embed.html?video_id=6410216279112",
           "play_mode": "iframe",
           "article_type": "video",
           "tags": [
@@ -2089,6 +2089,102 @@
       "priority_split": 5,
       "articles": [
         {
+          "id": "3699cea713f4",
+          "source_id": "bbc-video",
+          "source_name": "BBC World",
+          "provider": "BBC",
+          "category": "World",
+          "surface": "video",
+          "source_kind": "mixed",
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+          "body_text": "Record snowfall and rain in parts of the western Himalayas have caused at least 10 deaths and travel disruption due to avalanches and landslides, Indian meteorological officials have said. Some areas of Indian-administered Kashmir have seen six to nine feet of snow in December, while several weather stations have recorded up to 126.6mm of rain in the past 24 hours - the highest ever - they say. The recorded precipitation stands in stark contrast to recent lows in the mountainous region has experienced, believed to be due to climate change. Experts say it is being caused by low-pressure systems from the Mediterranean that are being intensified by this year's record El Niño phenomenon. Indian meteorological officials said the levels of snowfall recorded in the western Himalayas have not been seen in at least the past decade. \"In Sonamarg [which saw nearly 9ft of snow], we have likely never seen as much snow in December as we have witnessed now,\" Omar Abdullah, chief minister of Jammu and Kashmir, told reporters on Saturday. Heavy snowfall has also been recorded in Ladakh and some higher reaches of Himachal Pradesh. More than a dozen avalanches and landslides have been reported in the region, prompting officials to issue alerts. All 10 of the landslide- and avalanche-related deaths in the western Himalayas were reported in the last 48 hours. Across the border in Pakistan-administered Kashmir and provinces like Gilgit Baltistan, landslides and avalanches caused by the heavy snowfall have damaged buildings and infrastructure, as well as injuring people. Heavy snowfall raises the risk of avalanches by piling weight onto unstable snow, while rain can destabilise snow that has settled on slopes as well as the ground underneath, causing landslides. Meteorologists say the heavy snowfall in the region is mainly because of successive strong westerly disturbances – low-pressure systems that carry cold air and usually emerge from the Mediterranean. \"This is kind of extraordinary,\" said Shobhit Katiyar, of the Indian meteorology department in Himachal Pradesh state. \"We are seeing two westerlies back to back and, more importantly, they are moving very slowly.",
+          "url": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-27T15:04:29Z",
+          "embed_url": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+          "play_mode": "page_iframe",
+          "article_type": "text",
+          "tags": [
+            "World",
+            "BBC"
+          ],
+          "is_live": false,
+          "sort_order": 0
+        },
+        {
+          "id": "eb172f4fcae5",
+          "source_id": "bbc-video",
+          "source_name": "BBC World",
+          "provider": "BBC",
+          "category": "World",
+          "surface": "video",
+          "source_kind": "mixed",
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+          "body_text": "Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El Niño phenomenon, the country's president says. President Rodrigo Paz said he was \"deeply saddened\" by the deaths in the region of Tarija, where temperatures reached 40C in the past week. At the same time, heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people, he said. The weather extremes in the South American nation, facilitated by its diverse geography, show the varied influence that the same El Niño can have on weather patterns. This year's record El Niño - a periodic warming of sea surface temperatures in the Pacific - has already caused flooding and landslides in the mountainous Andes region, while having wider effects on weather systems around the globe. Eight of the 13 people killed by extreme heat in southern Bolivia were in Bermejo, including homeless people, according to state news agency ABI. The other five were in Villa Montes, including elderly people with health conditions. Temperatures in Tarija are expected to fall this week but are still forecast to reach 30C on 30 December, according to BBC Weather . Paz said he was \"deeply saddened\" by the deaths and offered his \"embrace and deepest condolences\" to the families. The regional health department said it had strengthened medical services at public hospitals and advised residents to stay properly hydrated. In the western La Paz region, heavy rainfall has affected about 2,000 families, Governor Luis Revilla said on Saturday. Authorities have declared a state of disaster. Rainfall and rising river levels have also damaged homes, crops, infrastructure and transport routes, leaving communities cut off, according to ABI. Paz said Bolivia's defence ministry was delivering food supplies to affected communities, while rescuers would continue searching for a three-year-old boy who had gone missing.",
+          "url": "https://www.bbc.com/news/articles/c3y0085rxvlko",
+          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-27T13:34:38Z",
+          "embed_url": "https://www.bbc.com/news/articles/c3y0085rxvlko",
+          "play_mode": "page_iframe",
+          "article_type": "text",
+          "tags": [
+            "World",
+            "BBC"
+          ],
+          "is_live": true,
+          "sort_order": 1
+        },
+        {
+          "id": "6f1c18a5493d",
+          "source_id": "bbc-video",
+          "source_name": "BBC World",
+          "provider": "BBC",
+          "category": "World",
+          "surface": "video",
+          "source_kind": "mixed",
+          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+          "body_text": "Two women have been killed by falling debris from an intercepted Houthi missile in Riyadh, Saudi Arabia's civil defence agency has said. One was Egyptian and the other Syrian, it said, adding that 24 others were injured by the shrapnel, including eight Saudi citizens. Civilian infrastructure suffered \"limited\" damage, authorities said. The deaths, which occurred on Saturday, are the first reported in the Saudi capital since October related to ongoing fighting between the country and Iran-backed Yemeni militant group. Houthi spokesman Yahya Sarea claimed that it successfully hit two power stations in the city, as well as a target in Khamis Mushait, which has not been officially confirmed. The Saudi civil defence agency said that among the injured were people of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationality. \"Authorities responded to the incident immediately,\" it added. The Houthis have been launching attacks on targets across Saudi Arabia as part of a fresh wave of fighting with a Saudi-led coalition tasked with defeating the separatist group, which controls most of Yemen's north-west. While shrapnel from two intercepted ballistic missiles damaged Riyadh's Kingdom Tower and injured 13 earlier this month, the last deadly attack on the Saudi capital was on 8 October, when three Saudi nationals were killed in strikes on its airport . Earlier that week, three more people were killed in two separate attacks on two different airports. The Houthis say they are retaliating for what they call a Saudi blockade of their territory, as well as strikes on the Yemeni capital, Sanaa. Sarea said on Saturday that Saudi warplanes had launched 197 air strikes on Sanaa in the prior 24 hours, killing and injuring \"dozens\". A Saudi-led coalition has been fighting the Houthis for more than a decade in support of Yemen's internationally recognised government.",
+          "url": "https://www.bbc.com/news/articles/cmrllk3glgp1o",
+          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+          "published_at": "2026-12-27T12:01:12Z",
+          "embed_url": "https://www.bbc.com/news/articles/cmrllk3glgp1o",
+          "play_mode": "page_iframe",
+          "article_type": "text",
+          "tags": [
+            "World",
+            "BBC"
+          ],
+          "is_live": false,
+          "sort_order": 2
+        },
+        {
+          "id": "717ec27530f4",
+          "source_id": "bbc-video",
+          "source_name": "BBC World",
+          "provider": "BBC",
+          "category": "World",
+          "surface": "video",
+          "source_kind": "mixed",
+          "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+          "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+          "body_text": "Dozens of people including police officers have been injured after anti-government protests descended into violent clashes on the streets of Tel Aviv. Israeli police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday. Israel's Magen David Adom (MDA) ambulance service said it treated 123 people including 37 officers. The police said 29 \"rioters\" had been arrested. The demonstrations, which have taken place over several weekends, are in support of ousted Prime Minister Benjamin Netanyahu, who was recently replaced by a minority government led by Gadi Eisenkot. Netanyahu has accused Eisenkot of entering office only by garnering the support of \"Israel's enemies\". His new government's appointment was supported by Arab-led parties. Read more on the anti-government protests in Israel here. More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source. Iran's government has declared a shutdown affecting tens of millions of people over fuel shortages worsened by its war with the US and Israel and the spread of flu. Middle East correspondent Hugo Bachega visits a family in Syria, two years on from the fall of the Assad regime. A mass wedding for Palestinian brides and grooms has taken place in the rubble-strewn streets of Gaza. Dozens of people had been inside the church for a funeral when the shooting began, local media report. Orla Guerin travelled through Yemen, with forces loyal to its internationally recognised government, to a remote desert battlefield where Houthi rebels were dislodged just days ago.",
+          "url": "https://www.bbc.com/news/videos/cqvgge7yl0x4o",
+          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-27T07:58:57Z",
+          "embed_url": "https://www.bbc.com/news/videos/cqvgge7yl0x4o",
+          "play_mode": "page_iframe",
+          "article_type": "video",
+          "tags": [
+            "World",
+            "BBC"
+          ],
+          "is_live": false,
+          "sort_order": 3
+        },
+        {
           "id": "8be32c6ef7c3",
           "source_id": "bbc-video",
           "source_name": "BBC World",
@@ -2110,7 +2206,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 0
+          "sort_order": 4
         },
         {
           "id": "680e4f4d5518",
@@ -2120,9 +2216,9 @@
           "category": "World",
           "surface": "video",
           "source_kind": "mixed",
-          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
           "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-          "body_text": "Dozens of people including police officers have been injured after anti-government protests descended into violent clashes on the streets of Tel Aviv. Israeli police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday. Israel's Magen David Adom (MDA) ambulance service said it treated 123 people including 37 officers. The police said 29 \"rioters\" had been arrested. The demonstrations, which have taken place over several weekends, are in support of ousted Prime Minister Benjamin Netanyahu, who was recently replaced by a minority government led by Gadi Eisenkot. Netanyahu has accused Eisenkot of entering office only by garnering the support of \"Israel's enemies\". His new government was supported by Arab-led parties. Netanyahu has vowed that rallies would continue until Eisenkot's ouster. His successor said he supported Israelis' right to protest but warned a clear line must be drawn between legitimate rallies and \"dangerous, false incitement\". Israeli police said 31 officers had been injured in Saturday's protests. \"We will continue to allow everyone to make their voices heard and exercise their right to protest, but we will not allow violence, harm to police officers or endangerment of human life,\" they added. MDA said that 74 of the people it treated - including 23 police officers - required further hospital treatment. The other 49 people - including 14 officers - were treated on-site. Anti-government street protests over the past few weeks have often turned violent. Last weekend, more than 30 people were taken to hospital including 13 officers following protests in Tel Aviv , while dozens were arrested. Netanyahu has described such rallies against Eisenkot's coalition government - formed last month - as a \"fight\" for their home and identity, adding that the government should have a \"solid Jewish majority\". Eisenkot called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\".",
+          "body_text": "Dozens of people including police officers have been injured after anti-government protests descended into violent clashes on the streets of Tel Aviv. Israeli police used stun grenades as hundreds of right-wing demonstrators broke through security perimeters onto the city's main Ayalon Highway on Saturday. Israel's Magen David Adom (MDA) ambulance service said it treated 123 people including 37 officers. The police said 29 \"rioters\" had been arrested. The demonstrations, which have taken place over several weekends, are in support of ousted Prime Minister Benjamin Netanyahu, who was recently replaced by a minority government led by Gadi Eisenkot. Netanyahu has accused Eisenkot of entering office only by garnering the support of \"Israel's enemies\". His new government's appointment was supported by Arab-led parties. Netanyahu has vowed that rallies would continue until Eisenkot's ouster. His successor said he supported Israelis' right to protest but warned that a clear line must be drawn between legitimate rallies and \"dangerous, false incitement\". Several protesters threw rocks, set fires in the street, and set off firecrackers and flares, while police deployed water cannons. MDA said that 74 of the people it treated - including 23 police officers - required further hospital treatment. The other 49 people - including 14 officers - were treated on-site. Israeli police said 31 officers had been injured in Saturday's protests. \"We will continue to allow everyone to make their voices heard and exercise their right to protest, but we will not allow violence, harm to police officers or endangerment of human life,\" they added. Eisenkot also said on Saturday that several Israelis had separately been arrested for threatening elected officials and planning an assassination, calling the matter a \"direct and immediate threat\" to Israel's stability. The office of Israel's internal security minister Yair Golan office said he was set to hold an emergency meeting with the prime minister on Sunday to \"address the escalation in violent incidents and attempted lynchings across the country\".",
           "url": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
           "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
           "published_at": "2026-12-26T23:19:31Z",
@@ -2134,7 +2230,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 1
+          "sort_order": 5
         },
         {
           "id": "a563a671fbf5",
@@ -2146,7 +2242,7 @@
           "source_kind": "mixed",
           "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
           "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
-          "body_text": "Traditional Korean restaurants are slowly disappearing across South Korea, and one of the core reasons is Banchan - small shareable side dishes that are considered essential in every traditional meal. The BBC's Jake Kwon tries cooking some of these side dishes, as he explains why this is the case. Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted. More than 1,000 people are estimated to have taken part in three events in Suffolk over two days. The landslide in the Mandeh area caused power outages and damage to roads and vehicles. BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions. Watch the latest news summary from BBC World News. International news updated 24 hours a day. More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days. More than 4,000 have been counted on one part of the Norfolk coast since September. At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says. Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December. King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth. Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.",
+          "body_text": "Traditional Korean restaurants are slowly disappearing across South Korea, and one of the core reasons is Banchan - small shareable side dishes that are considered essential in every traditional meal. The BBC's Jake Kwon tries cooking some of these side dishes, as he explains why this is the case. Watch the latest news summary from BBC World News. International news updated 24 hours a day. Bodycam footage shows officers searching a house on Christmas Eve and finding a 35-year-old suspect. Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted. More than 1,000 people are estimated to have taken part in three events in Suffolk over two days. The landslide in the Mandeh area caused power outages and damage to roads and vehicles. BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions. More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days. More than 4,000 have been counted on one part of the Norfolk coast since September. At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says. Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December. King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
           "url": "https://www.bbc.com/news/videos/c62kkdd52l3go",
           "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
           "published_at": "2026-12-26T23:06:43Z",
@@ -2158,7 +2254,7 @@
             "BBC"
           ],
           "is_live": true,
-          "sort_order": 2
+          "sort_order": 6
         },
         {
           "id": "16beb052c1ad",
@@ -2168,11 +2264,11 @@
           "category": "World",
           "surface": "video",
           "source_kind": "mixed",
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
           "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "body_text": "The Israeli military has assassinated Hezbollah's top military commander in an air strike to the south of Beirut. The Israel Defense Forces (IDF) said in a social media post that it hit Bilal Abu Issa, chief-of-staff for the Iran-backed Shia Islamist group, \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\". Hezbollah confirmed the death of its \"senior Jihadi commander\" Abu Issa \"following a treacherous Israeli attack\" and said a funeral procession would be held in the Lebanese capital later on Sunday. The strike marks Israel's most significant attack on the Lebanese armed group since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month. Israel also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza emergency services say were killed by Israel that day. Abu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking on the role about one year ago. He is the third Hezbollah military chief to have been killed by Israel since October 2023, when the group began firing at Israeli positions in what it said was in support of Palestinians in Gaza. A ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran. Israel accused Abu Issa of directing combat operations during that war and of being behind Hezbollah's \"force build up, operational planning and reconstruction efforts\". Hezbollah said Abu Issa joined the ranks in the mid-1980s and participated in high-profile operations prior to the end of Israel's occupation of southern Lebanon in 2000. It said he led the organisation's military operations during Israel's \"Operation Protective Edge\" - the 2014 Gaza war - and oversaw capacity building operations in his final role as military commander. Israel, Lebanon and the US agreed a ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon as the Lebanese army takes control.",
+          "body_text": "The Israeli military has assassinated Hezbollah's top military commander in an air strike to the south of Beirut. The Israel Defense Forces (IDF) said in a social media post that it hit Bilal Abu Issa, chief-of-staff for the Iran-backed Shia Islamist group, \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\". Hezbollah confirmed the death of its \"senior Jihadi commander\" Abu Issa \"following a treacherous Israeli attack\". Crowds of supporters joined his funeral procession through the Lebanese capital on Sunday. The strike marks Israel's most significant attack on the Lebanese armed group since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month. Lebanese President Joseph Aoun condemned the strike that killed Abu Issa as \"unacceptable\", saying it \"adds to the series of violations by Israel\" of a US-brokered ceasefire deal. Israel's Defence Minister Avigdor Lieberman said its military \"will act on all fronts to prevent our enemies from recovering, building up their strength and returning to threaten\" his nation. Israel also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza's emergency services said were killed by Israel that day. Abu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking on the role about one year ago. He is the third Hezbollah military chief to have been killed by Israel since October 2023, when the group began firing at Israeli positions in what it said was in support of Palestinians in Gaza. After an initial ceasefire beginning in November 2024, fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran. Israel, Lebanon and the US agreed another ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon. However, Hezbollah has rejected the plan, while Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.",
           "url": "https://www.bbc.com/news/articles/cw5yy4l24873o",
-          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
           "published_at": "2026-12-26T21:38:10Z",
           "embed_url": "https://www.bbc.com/news/articles/cw5yy4l24873o",
           "play_mode": "page_iframe",
@@ -2182,7 +2278,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 3
+          "sort_order": 7
         },
         {
           "id": "8bc975a9bd79",
@@ -2194,7 +2290,7 @@
           "source_kind": "mixed",
           "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
           "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-          "body_text": "US Ambassador to the UN Mike Waltz has said Cuba's regime is \"shaky\" and \"losing its footing\". Waltz said on Saturday that the country is \"the most diplomatically isolated that it has ever been\", as speculation grows that Donald Trump's administration is considering taking military action to topple the communist government there. The US military has said it is currently conducting \"maritime and amphibious training events\" in the Caribbean, including in the vicinity of Guantanamo Bay. A US Navy warship was also spotted off the coast of Cuba on Thursday. Cuban President Miguel Díaz-Canel said his country would not surrender in the face of \"the latent danger of aggression\". Footage verified by Reuters shows the USS Hershel \"Woody\" Williams about 7.5 miles (12km) off the coast of the eastern tip of Cuba on Thursday morning. It was filmed by a cruise ship passenger. The BBC has not independently verified the footage. A spokesperson for US Southern Command told the BBC that activity in the region was part of ongoing training events. \"The training includes maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats, to include narco-terrorists,\" it said in a statement. The Miami Herald also reported that more than a dozen US Air Force aerial refuelling tankers flew to Florida on Friday and Saturday . US President Donald Trump has in recent weeks repeatedly suggested the possibility of military action in Cuba. Earlier this week, he said that he would review whether military action was required and make a decision \"over the next couple of weeks\". The Trump administration argues that the island nation - just 90 miles (145km) south of Florida - is a national security threat to the US.",
+          "body_text": "The US ambassador to the UN has said Cuba's regime is \"shaky\" and \"losing its footing\". Mike Waltz said on Saturday the country was \"the most diplomatically isolated that it has ever been\", as speculation grows that US President Donald Trump's administration is considering taking military action to topple the communist government there. The US military said it was conducting \"maritime and amphibious training events\" in the Caribbean, including near Guantanamo Bay. A US Navy warship was also spotted off the coast of Cuba this week. Cuban President Miguel Díaz-Canel said his country would not surrender in the face of \"the latent danger of aggression\". Footage verified by Reuters shows the USS Hershel \"Woody\" Williams about 7.5 miles (12km) off the coast of the eastern tip of Cuba as of Thursday morning. It was filmed by a cruise ship passenger. The BBC confirmed via satellite firm Kpler that a vessel matching the warship's description was at that location at that time. It said the ship was last seen just after 23:00 on Friday to the south-east of Guantanamo Bay. A spokesperson for US Southern Command told the BBC that activity in the region was part of ongoing training events. This included \"maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats\", it said. The Miami Herald also reported that more than a dozen US Air Force aerial refuelling tankers flew to Florida on Friday and Saturday. Trump has repeatedly suggested possible military action in Cuba since returning to office and the successful capture of Venezuelan President Nicolás Maduro in a raid in January. However, his rhetoric on the Communist island state has ramped up of late. Earlier this week, he said he would review whether military action was required and make a decision \"over the next couple of weeks\".",
           "url": "https://www.bbc.com/news/articles/cmn44xd9ndxzo",
           "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
           "published_at": "2026-12-26T21:21:45Z",
@@ -2206,31 +2302,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 4
-        },
-        {
-          "id": "f8653f9008ca",
-          "source_id": "bbc-video",
-          "source_name": "BBC World",
-          "provider": "BBC",
-          "category": "World",
-          "surface": "video",
-          "source_kind": "mixed",
-          "title": "Landslide captured on CCTV in Indonesia",
-          "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-          "body_text": "CCTV footage captured a landslide in Indonesia's West Sumatra province on Christmas Day. The video shows the event from two different angles in the Mandeh area, as people flee the scene. Power outages and damage to vehicles were reported after the landslide, as well as blocking road access in the Pandan View resort. The landslide was confirmed by the National Disaster Management Agency of Indonesia, amid wider flooding and extreme weather alerts across the broader region in the lead-up to Christmas. South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics. Duterte, the front-runner to be the next president, is facing charges that she has unexplained wealth. Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go. Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west. The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service. Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say. The killing of Abby Choi sent shockwaves through Hong Kong - now a court has found her ex-husband and former in-laws guilty of her murder. Video footage shows the moment an unconscious motorcyclist in Vietnam was pulled from railway tracks mere seconds before a train came through.",
-          "url": "https://www.bbc.com/news/videos/c32lldq57wppo",
-          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
-          "published_at": "2026-12-26T20:33:37Z",
-          "embed_url": "https://www.bbc.com/news/videos/c32lldq57wppo",
-          "play_mode": "page_iframe",
-          "article_type": "video",
-          "tags": [
-            "World",
-            "BBC"
-          ],
-          "is_live": false,
-          "sort_order": 5
+          "sort_order": 8
         },
         {
           "id": "4ebf0206ea50",
@@ -2242,7 +2314,7 @@
           "source_kind": "mixed",
           "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
           "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-          "body_text": "Turkey placed the head of Hamas under tight security protection and restricted his communications in the final weeks of Israeli Prime Minister Benjamin Netanyahu's time in office over fears of an assassination attempt, a Palestinian official familiar with the step has told the BBC. The official said Turkish authorities moved Khalil al-Hayya to a heavily fortified facility in Istanbul and stopped him from using electronic communications. He claimed Turkey had informed al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. The BBC has approached Turkish and Israeli officials for comment. Al-Hayya succeeded Yahya Sinwar, widely considered to have mastermind the 7 October 2023 attack on Israel, as Hamas's overall leader after Sinwar was killed by Israeli forces in October 2024. He survived an Israeli air strike on his office in Doha, Qatar, on 9 September 2025, alongside other senior Hamas officials. The attack targeted the movement's leadership as it was meeting to discuss a US proposal for a ceasefire in Gaza. Hamas has accused Israel of carrying out assassinations of its officials in Jordan, the United Arab Emirates, Malaysia, Lebanon, Iran and Qatar. Israel has a long history of targeting Hamas's political and military leaders abroad but never on Turkish soil - a place Hamas has considered a safe haven. Turkey has announced on several occasions that it had arrested individuals and dismantled alleged Mossad-linked networks operating inside the country. Ankara said these networks had been monitoring the movements of Palestinian political figures affiliated with Hamas and other factions who were living in Turkey. Relations between Israel and Turkey have sharply deteriorated in recent years, particularly over Israel's war in Gaza and Turkish President Recep Tayyip Erdogan's outspoken criticism of Israel.",
+          "body_text": "Turkey placed the head of Hamas under tight security protection and restricted his communications in the final weeks of Israeli Prime Minister Benjamin Netanyahu's time in office over fears of an assassination attempt, a Palestinian official familiar with the step has told the BBC. The official said Turkish authorities moved Khalil al-Hayya to a heavily fortified facility in Istanbul and stopped him from using electronic communications. He claimed Turkey had informed al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. The BBC has approached Turkish and Israeli officials for comment. Al-Hayya succeeded Yahya Sinwar, widely considered to have masterminded the 7 October 2023 attack on Israel, as Hamas's overall leader after Sinwar was killed by Israeli forces in October 2024. He survived an Israeli air strike on his office in Doha, Qatar, on 9 September 2025, alongside other senior Hamas officials. The attack targeted the movement's leadership as it was meeting to discuss a US proposal for a ceasefire in Gaza. Hamas has accused Israel of carrying out assassinations of its officials in Jordan, the United Arab Emirates, Malaysia, Lebanon, Iran and Qatar. Israel has a long history of targeting Hamas's political and military leaders abroad but never on Turkish soil - a place Hamas has considered a safe haven. Turkey has announced on several occasions that it had arrested individuals and dismantled alleged Mossad-linked networks operating inside the country. Ankara said these networks had been monitoring the movements of Palestinian political figures affiliated with Hamas and other factions who were living in Turkey. Relations between Israel and Turkey have sharply deteriorated in recent years, particularly over Israel's war in Gaza and Turkish President Recep Tayyip Erdogan's outspoken criticism of Israel.",
           "url": "https://www.bbc.com/news/articles/crz99gl7dpdzo",
           "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
           "published_at": "2026-12-26T19:03:59Z",
@@ -2254,7 +2326,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 6
+          "sort_order": 9
         },
         {
           "id": "5805fe76b74c",
@@ -2264,9 +2336,9 @@
           "category": "World",
           "surface": "video",
           "source_kind": "mixed",
-          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "title": "Beirut flights to resume after street protests stopped air travel",
           "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-          "body_text": "Beirut authorities suspended all flights on Sunday after anti-government protests by Hezbollah supporters resumed, blocking roads leading to the city's airport again. The showdown between the Iran-backed group and the government was triggered by a move by the authorities to disarm it, which Hezbollah has rejected. The disruption coincided with the busy holiday season, and passengers were forced to walk the last stretch to and from Beirut airport, dragging their luggage with them. Burning tyres and mounds of dirt and rubble dumped on the main road blocked the way. On Saturday airport authorities said all flights to and from Beirut would be suspended from 06:00 (04:00 GMT) until midday on Monday. \"The decision comes because flight crews, airline staff and airport workers are unable to reach their workplaces due to protesters blocking the roads leading to the airport,\" the announcement said. The protests had paused for two days over Christmas but resumed on Saturday. Such scenes have become familiar during more than three weeks of protest mobilised by Hezbollah. There have also been heightened tensions in the town of Khaldeh, just to the south of Beirut, where Hezbollah supporters tried to block roads. Security forces intervened to try to restore calm after heavy gunfire was reported. The standoff was triggered by the government's decision to refer the seizure of half a tonne of Hezbollah explosives to a national security court several weeks ago. Hezbollah, which has been seriously weakened by Israel's war against it this year and in 2024, has portrayed the move as both an existential threat and a sign that the government is caving in to foreign pressure, especially from the US. On Saturday the Israeli military said it had targeted Hezbollah's chief of staff , Bilal Abu Issa, with an air strike on a residential apartment block south of Beirut. If confirmed, Abu Issa would be the third Hezbollah military leader Israel has assassinated since October 2023. Hezbollah insists, as it has done for decades - that it has the right to bear weapons on the grounds that it remains the only effective resistance force in Lebanon against Israel. Many Lebanese - and not just from the Shia community to which Hezbollah belongs - believe this.",
+          "body_text": "Authorities in Beirut briefly suspended all flights after anti-government protests by Hezbollah supporters resumed, blocking roads leading to the Lebanese capital's airport again. The showdown between the Iran-backed group and the government was triggered by a move by the authorities to disarm it, which Hezbollah has rejected. The disruption coincided with the busy holiday season, with passengers on Saturday forced to walk the last stretch to and from the airport while dragging their luggage. Burning tyres and mounds of dirt and rubble dumped on the main road blocked the way. Airport authorities initially said flights would be suspended until midday on Monday, before announcing they would resume on Sunday. The suspension - which had begun early on Saturday morning - was enacted because \"flight crews, airline staff and airport workers are unable to reach their workplaces due to protesters blocking the roads leading to the airport\". Staff routes had since been cleared, airport authorities later said. The protests had paused for two days over Christmas but resumed on Saturday. Such scenes have become familiar during more than three weeks of protest mobilised by Hezbollah. There have also been heightened tensions in the town of Khaldeh, just to the south of Beirut, where Hezbollah supporters tried to block roads. Security forces intervened to try to restore calm after heavy gunfire was reported. The standoff was triggered by the government's decision to refer the seizure of half a tonne of Hezbollah explosives to a national security court several weeks ago. Hezbollah, which has been seriously weakened by Israel's war against it this year and in 2024, has portrayed the move as both an existential threat and a sign that the government was caving to foreign pressure, especially from the US. The Israeli military said on Saturday that it had targeted Hezbollah's chief-of-staff , Bilal Abu Issa, with an air strike on a residential apartment block south of Beirut - the third Hezbollah military leader Israel has assassinated since October 2023. Hezbollah insists, as it has done for decades - that it has the right to bear weapons on the grounds that it remains the only effective resistance force in Lebanon against Israel.",
           "url": "https://www.bbc.com/news/articles/c6y44ped40gzo",
           "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
           "published_at": "2026-12-26T18:27:47Z",
@@ -2278,7 +2350,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 7
+          "sort_order": 10
         },
         {
           "id": "b31946d016bd",
@@ -2290,7 +2362,7 @@
           "source_kind": "mixed",
           "title": "At least 21 people killed in crowd crush in northern Nigeria",
           "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-          "body_text": "At least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeria's northern Bauchi state, police said. Thousands of people had gathered there to collect food and Christmas gifts on Saturday. Those involved in the incident are believed to have come mainly from Christian communities in the predominantly Muslim state. It comes a day after at least 19 people died and over a dozen were injured in two crushes in Calabar in southern Nigeria. The president of the Christian Association of Nigeria (CAN) in northern Nigeria, Rev John Hayab, told the BBC many people had arrived early, but some struggled to get to the front of the crowd. He said the gift distribution was an annual tradition in the state, with the government inviting people to collect presents after Christmas. According to Rev Hayab, the entrance gate had not yet been opened when the crowd surged, leaving several women and children dead and others injured. Bauchi State Police Commissioner Sani-Omolori Aliyu said some people fell as the crowd surged through the gate, with others trampled underfoot. Several people were taken to hospital. He expressed sorrow over the loss of life and prayed for a speedy recovery for those injured. The commissioner also ordered an investigation to establish what happened and confirm the number of casualties. Rev Hayab criticised the way the gifts were distributed, saying people should not have been made to struggle in a queue to receive assistance. He said the authorities could have organised the distribution by collecting the names of beneficiaries through their various religious organisations rather than asking large numbers of people to gather at the governor's residence.",
+          "body_text": "At least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeria's northern Bauchi state, police have said. Thousands of people had gathered there to collect food and Christmas gifts on Saturday. Those involved in the incident are believed to have come mainly from Christian communities in the predominantly Muslim state. It comes a day after at least 19 people died and over a dozen were injured in two crushes in Calabar in southern Nigeria. The president of the Christian Association of Nigeria (CAN) in northern Nigeria, Rev John Hayab, told the BBC many people had arrived early, but some struggled to get to the front of the crowd. He said the gift distribution was an annual tradition in the state, with the government inviting people to collect presents after Christmas. The entrance gate had not yet been opened when the crowd surged, leaving several women and children dead and others injured, according to Rev Hayab. Bauchi State Police Commissioner Sani-Omolori Aliyu said some people fell as the crowd surged through the gate, with others trampled underfoot. Several people were taken to hospital. He expressed sorrow over the loss of life and prayed for a speedy recovery for those injured. The commissioner also ordered an investigation to establish what happened and confirm the number of casualties. Rev Hayab criticised the way the gifts were distributed, saying people should not have been made to struggle in a queue to receive assistance. He said the authorities could have organised the distribution by collecting the names of beneficiaries through their various religious organisations rather than asking large numbers of people to gather at the governor's residence.",
           "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o",
           "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
           "published_at": "2026-12-26T18:18:43Z",
@@ -2302,7 +2374,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 8
+          "sort_order": 11
         },
         {
           "id": "0269a95da5a2",
@@ -2326,7 +2398,7 @@
             "BBC"
           ],
           "is_live": false,
-          "sort_order": 9
+          "sort_order": 12
         },
         {
           "id": "b009fd1438fc",
@@ -2345,78 +2417,6 @@
           "embed_url": "https://www.bbc.com/news/articles/cmq55l7xl5qpo",
           "play_mode": "page_iframe",
           "article_type": "text",
-          "tags": [
-            "World",
-            "BBC"
-          ],
-          "is_live": false,
-          "sort_order": 10
-        },
-        {
-          "id": "7048203358db",
-          "source_id": "bbc-video",
-          "source_name": "BBC World",
-          "provider": "BBC",
-          "category": "World",
-          "surface": "video",
-          "source_kind": "mixed",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-          "body_text": "Boko Haram has killed 56 Chadian soldiers and injured 145 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army. More than 200 Boko Haram members were killed, including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured. Chadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border. France, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people. \"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said. He wished a \"speedy recovery to the wounded\", who included the area commander. Acheikha's statement on state television came the day after the attack, which he said occurred on Thursday. An earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours. Chad's President Mahamat Idriss Déby vowed to continue military operations against Boko Haram after the attack. Speaking to journalists during a visit to wounded soldiers in hospital on Saturday, Déby said the military was pursuing the fighters, who he said had fled towards neighbouring Niger. For more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently. In May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.",
-          "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
-          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-          "published_at": "2026-12-26T08:34:20Z",
-          "embed_url": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
-          "play_mode": "page_iframe",
-          "article_type": "text",
-          "tags": [
-            "World",
-            "BBC"
-          ],
-          "is_live": false,
-          "sort_order": 11
-        },
-        {
-          "id": "1a57ff6dbb6a",
-          "source_id": "bbc-video",
-          "source_name": "BBC World",
-          "provider": "BBC",
-          "category": "World",
-          "surface": "video",
-          "source_kind": "mixed",
-          "title": "Japan's defence minister admits failures over soldier's death",
-          "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-          "body_text": "Japanese Defence Minister Shinjiro Koizumi has acknowledged failures including that he did not properly communicate with top officials about the death of a soldier during a \"private training session\". Five people have been arrested since the officer was allegedly beaten to death in the mountains of Matsumoto city in central Japan in September. Koizumi's comments on Friday came after an initial investigation into the death found the minister never approached officials about the case until it surfaced in the media earlier this month. On Wednesday, Japanese Prime Minister Sanae Takaichi criticised the minister for taking more than two months to inform her about the incident. Last week, police arrested a 35-year-old former Self-Defence Force member and four active-duty personnel on suspicion of beating the male soldier with whips and bamboo swords and shocking him with a stun gun over a four-day period from 19 to 22 September. Local media reported the alleged victim was a 25-year-old lieutenant who died on 24 September. Koizumi and defence officials have faced mounting criticism over why the incident was not publicly disclosed until the news broke on 8 December, the same day Takaichi was notified. At a news conference on Friday, Koizumi claimed \"ultimate responsibility\" for what happened in the defence ministry and Self-Defence Force, and pledged to reflect on the handling of the case to ensure such a thing would not happen again. He acknowledged the investigation found that he had not been proactive in seeking out information and noted that it found that the report he received on the incident did not include all of the important information. Koizumi said earlier in the week he was informed on 25 September that the soldier had died after taking part in a martial arts event. Koizumi said he did not know that the possible cause of death was physical assault until the newspaper Yomiuri reported it and that he ordered an investigation into the death after he met the alleged victim's family on 14 December. On Friday, Koizumi said investigations into the death would continue but countermeasures would also be implemented including that all Self-Defence Force deaths inside and outside official duties, excluding illness, be directly reported to him.",
-          "url": "https://www.bbc.com/news/articles/cwy88y54lv9jo",
-          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
-          "published_at": "2026-12-26T05:10:00Z",
-          "embed_url": "https://www.bbc.com/news/articles/cwy88y54lv9jo",
-          "play_mode": "page_iframe",
-          "article_type": "text",
-          "tags": [
-            "World",
-            "BBC"
-          ],
-          "is_live": false,
-          "sort_order": 12
-        },
-        {
-          "id": "ef820fdbebad",
-          "source_id": "bbc-video",
-          "source_name": "BBC World",
-          "provider": "BBC",
-          "category": "World",
-          "surface": "video",
-          "source_kind": "mixed",
-          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-          "body_text": "Volodymyr Zelensky has warned of possible \"massive\" Russian strikes ahead of the new year, when the second of three short ceasefires between the two nations is due to take place. The Ukrainian president said his country's intelligence officers had \"obtained clear information that Russia is preparing new strikes\". His warning comes after Moscow resumed strikes across Ukraine shortly after the first two-day truce, held over Christmas, expired on Friday night. Ballistic missiles hit the capital, Kyiv, within minutes of the 23:00 (21:00 GMT) end time passing, killing at least one and knocking out water supply to a large swathe of the city, local officials said. Another person was killed in Sloviansk, while overnight strikes were reported in Zaporizhzhia and Odesa. Russia's defence ministry said it had intercepted 87 Ukrainian drones. The resumption of Russia's attacks on Ukraine came after Moscow refused to extend the US-brokered ceasefire across the holiday period. The next 48-hour ceasefire is timed to coincide with New Year's Eve and Day, while a third is scheduled for 5-7 January to cover Orthodox Christmas \"There could be a massive attack a few days before New Year,\" Zelensky said in a video. He wrote on X that the strikes had targeted \"essential infrastructure\", including energy facilities and bridges across the Dnipro River. \"Putin is deliberately doing everything to discredit the diplomatic efforts of the American side and make life extremely difficult for people in our cities and communities, even during an agreed period of quiet,\" he said. Zelensky also reported that at least 3,000 apartment buildings in Kyiv were without heating as a result of Russian attacks. Kyiv Mayor Vitali Klitschko confirmed one person had died as a result of a Russian strike, with 14 others injured, seven of them seriously.",
-          "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
-          "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-          "published_at": "2026-12-25T21:14:34Z",
-          "embed_url": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
-          "play_mode": "iframe",
-          "article_type": "video",
           "tags": [
             "World",
             "BBC"
@@ -2522,46 +2522,46 @@
       "priority_split": 0,
       "articles": [
         {
-          "id": "26134c9c1273",
+          "id": "f98e60f3b2de",
           "source_id": "elcomercio-senaste",
           "source_name": "Senaste",
           "provider": "El Comercio",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "¿Tu hijo es ciudadano estadounidense? Así puede pedir tu Green Card y esto es lo que cuesta",
-          "summary": "Tu hijo ciudadano puede ser la clave para tu residencia legal. Esto es lo que debe cumplir y lo que tú debes saber.",
-          "body_text": "Si tu hijo nació en Estados Unidos, es ciudadano estadounidense. Eso abre una posibilidad para los padres que quieren obtener la residencia permanente, pero no ocurre de manera automática ni mientras el hijo es menor de edad. El gobierno tiene un camino establecido, con pasos y condiciones que tanto el hijo como los padres deben cumplir. Por eso conviene entender cómo funciona antes de iniciar cualquier trámite o de hacer planes. En esta nota te explicamos cómo se solicita, cuánto cuesta, cuánto tiempo toma y qué documentos se necesitan. Un hijo nacido en EE.UU. es ciudadano estadounidense y puede pedir la green card de sus padres cuando cumpla 21 años. Antes de esa edad no puede hacerlo, precisa el Servicio de Ciudadanía e Inmigración (USCIS). Los costos de USCIS suman unos US$2,100 por padre o madre, sin contar abogado, examen médico ni otros gastos, precisa Electronic Code of Federal Regulations (ECFR). En resumen: sumando las dos etapas, el trámite completo puede tardar entre uno y tres años o más.",
-          "url": "https://elcomercio.pe/mag/usa/local-us/green-card-por-tu-hijo-ciudadano-desde-que-edad-puede-pedirla-cuales-son-los-requisitos-y-cuanto-cuesta-nnda-nnlt-noticia/",
-          "image_url": "https://elcomercio.pe/resizer/v2/H5J46WRYJZGSZGMR5W3J7L253E.jpg?auth=72098073f18c16d939adc6ea4e4378cfb4971ab9b9f7ae4af8825f8a858dda4c&width=980&height=528&quality=75&smart=true",
-          "published_at": "2026-12-27T07:43:09Z",
-          "embed_url": "https://elcomercio.pe/mag/usa/local-us/green-card-por-tu-hijo-ciudadano-desde-que-edad-puede-pedirla-cuales-son-los-requisitos-y-cuanto-cuesta-nnda-nnlt-noticia/",
+          "title": "Desde “Wednesday” hasta “Bridgerton” y el live-action de “One Piece”: las 20 series de Netflix que regresan en el 2027",
+          "summary": "¿Esperas \"Wednesday\" u \"One Piece\"? Descubre las 20 series de Netflix que preparan nuevos episodios para el 2027.",
+          "body_text": "Si tienes una serie de Netflix que dejaste en pleno suspenso y desde entonces vives esperando noticias, acomódate. Y es que el gigante del streaming ya reveló cuáles de sus producciones televisivas regresan en el 2027 y la reunión está potente, pues “Wednesday”, “Bridgerton”, “One Piece” y compañía tienen nuevos episodios en camino. Por lo tanto, aquí te armé la guía para que sepas cuáles vuelven, qué temporada toca y qué historias se preparan para decir adiós. ¡Anda alistando tu agenda! Vale precisar que el anuncio llegó el pasado viernes 25 de diciembre del 2026, en plena celebración navideña, con un video promocional difundido durante la cobertura de la NFL en la plataforma de la “N” roja. Así, el adelanto incluye una selección para todos los gustos, que va desde la fantasía, el romance, el misterio y la acción hasta la comedia. Antes de continuar, mira el clip oficial: Debajo de estas líneas, conoce los 20 títulos televisivos de Netflix, con sus respectivas temporadas, que vuelven en el 2027: “Wednesday” es la principal serie en inglés de Netflix, por lo que su retorno es uno de los más esperados. En su tercera entrega, Merlina Addams, interpretada por Jenna Ortega, cursará su último año en Nevermore. Además, parte de la historia se desarrollará en París, donde ella y Dedos buscarán a Enid (Emma Myers), quien desapareció tras la temporada 2. El reparto suma a Eva Green como Ophelia, la hermana perdida de Morticia. También figuran: Winona Ryder, Lena Headey, James Lance y Andrew McCarthy. ¿Te apasionan las series y películas? Sigue nuestro canal en WhatsApp para recibir las novedades más comentadas directamente en tu celular 👉 Únete aquí",
+          "url": "https://elcomercio.pe/mag/fama/que-ver/las-series-de-netflix-que-regresan-en-el-2027-nnda-nnlt-noticia/",
+          "image_url": "https://elcomercio.pe/resizer/v2/XEA3AV535NBYDL2OWLUNHOC4KA.jpg?auth=012a8519ed0b4509cae916f9322147461b0f1cf370e3794dcdabaaa771d6c4d4&width=980&height=528&quality=75&smart=true",
+          "published_at": "2026-12-27T15:24:13Z",
+          "embed_url": "https://elcomercio.pe/mag/fama/que-ver/las-series-de-netflix-que-regresan-en-el-2027-nnda-nnlt-noticia/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
-            "Green card, Estados Unidos, USA",
-            "Local US",
+            "series de Netflix 2027, series de Netflix, 2027, series que regresan a Netflix en 2027, estrenos de Netflix 2027, Merlina temporada 3, Bridgerton temporada 5, One Piece temporada 3 Netflix, Ginny y Georgia temporada 4, El problema de los 3 cuerpos temporada 2, series de Netflix que terminan en 2027, nuevas temporadas de Netflix",
+            "Qué ver",
             "Senaste",
             "El Comercio"
           ],
-          "is_live": false,
+          "is_live": true,
           "sort_order": 0
         },
         {
-          "id": "6b8d3cb1a03b",
+          "id": "cda5e9114c0d",
           "source_id": "elcomercio-senaste",
           "source_name": "Senaste",
           "provider": "El Comercio",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Dólar BCV hoy, sábado 26 de diciembre: Tipo de cambio y tasa oficial en Venezuela",
-          "summary": "Revisa aquí el valor del dólar según el BCV para la jornada del viernes 25.",
-          "body_text": "Dólar BCV en Venezuela hoy, sábado 26 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
-          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
-          "image_url": "https://elcomercio.pe/resizer/v2/HZNBHGP2YRAU3NO67OQHIWNZJM.png?auth=35309138203a86bcba36012631e8c2820b7b941cbaf739c46dde1f07de59e2f1&width=980&height=528&quality=75&smart=true",
-          "published_at": "2026-12-27T01:27:00Z",
-          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
+          "title": "Precio del dólar BCV hoy, domingo 27 de diciembre: Revisa la tasa oficial en Venezuela",
+          "summary": "Dólar en Venezuela HOY: Revisa aquí la cotización del dólar en Venezuela según el Banco Central del 27 de diciembre.",
+          "body_text": "Dólar BCV en Venezuela hoy, domingo 27 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
+          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
+          "image_url": "https://elcomercio.pe/resizer/v2/FHSUBSCEARC6HLWRN6YTIIVRKE.png?auth=574052be92432a54dd55cefbd68e1de9d3307c4caff735feb881d5d5525af02d&width=980&height=528&quality=75&smart=true",
+          "published_at": "2026-12-27T14:58:13Z",
+          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -2799,20 +2799,20 @@
       "priority_split": 0,
       "articles": [
         {
-          "id": "6b8d3cb1a03b",
+          "id": "cda5e9114c0d",
           "source_id": "elcomercio-economia",
           "source_name": "Economia",
           "provider": "El Comercio",
           "category": "Economia",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Dólar BCV hoy, sábado 26 de diciembre: Tipo de cambio y tasa oficial en Venezuela",
-          "summary": "Revisa aquí el valor del dólar según el BCV para la jornada del viernes 25.",
-          "body_text": "Dólar BCV en Venezuela hoy, sábado 26 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
-          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
-          "image_url": "https://elcomercio.pe/resizer/v2/HZNBHGP2YRAU3NO67OQHIWNZJM.png?auth=35309138203a86bcba36012631e8c2820b7b941cbaf739c46dde1f07de59e2f1&width=980&height=528&quality=75&smart=true",
-          "published_at": "2026-12-27T01:27:00Z",
-          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
+          "title": "Precio del dólar BCV hoy, domingo 27 de diciembre: Revisa la tasa oficial en Venezuela",
+          "summary": "Dólar en Venezuela HOY: Revisa aquí la cotización del dólar en Venezuela según el Banco Central del 27 de diciembre.",
+          "body_text": "Dólar BCV en Venezuela hoy, domingo 27 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
+          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
+          "image_url": "https://elcomercio.pe/resizer/v2/FHSUBSCEARC6HLWRN6YTIIVRKE.png?auth=574052be92432a54dd55cefbd68e1de9d3307c4caff735feb881d5d5525af02d&width=980&height=528&quality=75&smart=true",
+          "published_at": "2026-12-27T14:58:13Z",
+          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -3076,25 +3076,25 @@
       "priority_split": 0,
       "articles": [
         {
-          "id": "3289481da3d9",
+          "id": "cda5e9114c0d",
           "source_id": "elcomercio-mundo",
           "source_name": "Mundo",
           "provider": "El Comercio",
           "category": "Mundo",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Efemérides del 27 de diciembre: ¿Qué pasó en el mundo un día como hoy?",
-          "summary": "Efemérides | Conoce qué sucedía en el mundo un 27 de diciembre, un día cargado de nacimientos, muertes y otros momentos históricos que conmocionaron al mundo.",
-          "body_text": "En un 27 de diciembre, pero de 1945, se crea oficialmente el Fondo Monetario Internacional (FMI). 537.- Se inaugura en Constantinopla, actual Estambul, la basílica de Santa Sofía. 1917.- En la Unión Soviética se firma el decreto de nacionalización de los bancos privados y su fusión en un banco estatal. 1928.- Ejecutado Maximiliano Vigueras, el jefe de bandidos más famoso de México. 1947.- Se promulga la Constitución de la República Italiana, primera ley suprema del país que entró en vigor el 1 de enero de 1948. 1949.- Países Bajos reconoce la independencia de Indonesia. 1968.- Regresa a la Tierra el Apolo-8, la primera misión tripulada de la NASA que orbitó la Luna. 1979.- Las tropas de la Unión Soviética pisan oficialmente Afganistán y lo abandonan en 1989, meses antes de la caída del muro de Berlín. 1995.- Tras casi 30 años de ocupación, el Ejército israelí abandona Ramala (norte de Jerusalén), sexta localidad de Cisjordania donde entra en vigor la autonomía palestina. 1997.- Asesinado a tiros en la prisión de alta seguridad de Maze (Irlanda del Norte) Bill Wright, un destacado paramilitar protestante. 1999.- Irak y Siria acuerdan restablecer relaciones diplomáticas, tras una ruptura de 20 años. 2002.- China inicia las obras del trasvase de agua del río Yangtsé al norte del país, en lo que fue la mayor obra de este tipo en el mundo. .- Hallada en el cerro del Molinete, en Cartagena (España), una escultura completa del emperador Augusto, del siglo I, representado como sumo sacerdote y de dos metros de altura. 2004.- Se produce el estallido de energía más potente observado de la historia en una estrella de neutrones (Magnetar) a 50.000 años luz. 2006.- Es lanzado al espacio el satélite europeo Corot para la detección de planetas extrasolares. 2018.- Emiratos Árabes Unidos anuncia la reapertura de su embajada en Damasco tras siete años cerrada por el conflicto armado en el país. 2020.- Se inicia oficialmente en todos los países de la Unión Europea (UE) la campaña de vacunación masiva contra la covid-19, la estrategia de mayores dimensiones desplegada en Europa contra una pandemia. 2024.- Un incendio sin víctimas destruye el Hotel Morrison de Los Ángeles, construido en 1914 y símbolo histórico de la ciudad. 1571.- Johannes Kepler, astrónomo alemán. 1822.- Louis Pasteur, biólogo francés. 1901.- Marlene Dietrich, actriz alemana. 1943.- Joan Manuel Serrat, cantautor español. 1948.- Gerard Depardieu, actor francés. 1968.- Diego Ramón Jiménez Salazar conocido como Diego el Cigala, cantaor de flamenco español. 1981.- Javine Hylton, conocida como ‘Javine’, cantante británica. 1995.- Timothée Chalamet, actor estadounidense. 1585.- Pierre de Ronsard, poeta francés. 2002.- George Roy Hill, cineasta estadounidense. 2003.- Alan Bates, actor británico. 2006.- Pierre Delanoë, músico francés. 2016.- Carrie Fisher, actriz estadounidense. 2023.- Jacques Delors, político francés, uno de los artífices de la construcción europea. 2024.- Olivia Hussei, actriz de origen argentino, protagonista de ‘Romeo y Julieta’ de Franco Zeffirelli.",
-          "url": "https://elcomercio.pe/mundo/actualidad/efemerides-del-27-de-diciembre-que-paso-en-el-mundo-un-dia-como-hoy-fondo-monetario-internacional-fmi-ultimas-noticia-2/",
-          "image_url": "https://elcomercio.pe/resizer/v2/IWOYM2K3QFBCZPHYS2XJ7DSWEI.jpg?auth=bcccfe7dd7cb736e83d2af0fe6e1af2d5900dfd4bbca5edf7566a059b59ddf13&width=980&height=528&quality=75&smart=true",
-          "published_at": "2026-12-27T01:30:00Z",
-          "embed_url": "https://elcomercio.pe/mundo/actualidad/efemerides-del-27-de-diciembre-que-paso-en-el-mundo-un-dia-como-hoy-fondo-monetario-internacional-fmi-ultimas-noticia-2/",
+          "title": "Precio del dólar BCV hoy, domingo 27 de diciembre: Revisa la tasa oficial en Venezuela",
+          "summary": "Dólar en Venezuela HOY: Revisa aquí la cotización del dólar en Venezuela según el Banco Central del 27 de diciembre.",
+          "body_text": "Dólar BCV en Venezuela hoy, domingo 27 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
+          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
+          "image_url": "https://elcomercio.pe/resizer/v2/FHSUBSCEARC6HLWRN6YTIIVRKE.png?auth=574052be92432a54dd55cefbd68e1de9d3307c4caff735feb881d5d5525af02d&width=980&height=528&quality=75&smart=true",
+          "published_at": "2026-12-27T14:58:13Z",
+          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
-            "Efemérides 27 de diciembre, Efemérides, 27 de diciembre, ¿Qué pasó un 27 de diciembre?, Un día como hoy, FMI, Fondo Monetario Internacional",
-            "Actualidad",
+            "Dolar, Dolar BCV, Venezuela, Cotización del dolar",
+            "Venezuela",
             "Mundo",
             "El Comercio"
           ],
@@ -3102,25 +3102,25 @@
           "sort_order": 0
         },
         {
-          "id": "6b8d3cb1a03b",
+          "id": "34901a48e11d",
           "source_id": "elcomercio-mundo",
           "source_name": "Mundo",
           "provider": "El Comercio",
           "category": "Mundo",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Dólar BCV hoy, sábado 26 de diciembre: Tipo de cambio y tasa oficial en Venezuela",
-          "summary": "Revisa aquí el valor del dólar según el BCV para la jornada del viernes 25.",
-          "body_text": "Dólar BCV en Venezuela hoy, sábado 26 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
-          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
-          "image_url": "https://elcomercio.pe/resizer/v2/HZNBHGP2YRAU3NO67OQHIWNZJM.png?auth=35309138203a86bcba36012631e8c2820b7b941cbaf739c46dde1f07de59e2f1&width=980&height=528&quality=75&smart=true",
-          "published_at": "2026-12-27T01:27:00Z",
-          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
+          "title": "Zelensky confirma un nuevo ataque con el misil balístico FP-7 contra una fábrica militar rusa",
+          "summary": "Volodymyr Zelensky destacó el uso de tecnología balística propia en territorio ruso, aunque la AFP indicó que no pudo verificar la información del ataque.",
+          "body_text": "Ucrania afirmó este domingo haber atacado una fábrica en Rusia con su misil balístico FP-7, que ya aseguró haber utilizado en territorio ucraniano ocupado a principios de semana. Las capacidades balísticas de Ucrania son inferiores a las de Rusia, lo que obliga a su ejército a recurrir a drones y a su misil de crucero Flamingo para sus ataques de largo alcance. Pero estos proyectiles se derriban con mucha más facilidad en pleno vuelo. También utiliza misiles occidentales, dependiendo de cuántos tiene y del suministro de sus aliados. “Por primera vez, los combatientes ucranianos lograron atacar un objetivo en territorio ruso utilizando exclusivamente las capacidades balísticas y de misiles de Ucrania”, afirmó el presidente Volodymyr Zelensky en Facebook. El objetivo era una fábrica en la región fronteriza de Briansk, que según él fabrica componentes para los misiles rusos. Zelensky afirma que han recurrido al “uso combinado de misiles FP-5, FP-7, Neptune y Sapsan”. La AFP no ha podido verificar esta información. MIRA AQUÍ: Trump espera que ni Rusia ni Ucrania rompan el alto el fuego de Navidad Las autoridades de la región de Briansk informaron el domingo de tres heridos en un ataque ucraniano, así como de daños en edificios residenciales, infraestructuras sociales, colegios y jardines de infancia. El FP-7 es un misil balístico ucraniano de corto alcance fabricado por Fire Point, la empresa detrás del misil de crucero Flamingo. Se considera una alternativa menos costosa al ATACMS estadounidense y tiene un alcance estimado entre 200 y 300 km.",
+          "url": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-volodymyr-zelensky-confirma-un-nuevo-ataque-con-el-misil-balistico-fp-7-contra-una-fabrica-militar-rusa-ultimas-noticia/",
+          "image_url": "https://elcomercio.pe/resizer/v2/ZIIUMHNWUJDITKKTUMNYURDQZQ.jpg?auth=8abab9126a85cf29ab5f909582932198c1ce8b74e3380440e6278a5f11ae20df&width=980&height=528&quality=75&smart=true",
+          "published_at": "2026-12-27T14:30:54Z",
+          "embed_url": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-volodymyr-zelensky-confirma-un-nuevo-ataque-con-el-misil-balistico-fp-7-contra-una-fabrica-militar-rusa-ultimas-noticia/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
-            "Dolar, Dolar BCV, Venezuela, Cotización del dolar",
-            "Venezuela",
+            "Ucrania ataca Rusia, Ucrania, Rusia, Misil balístico FP-7, Guerra Rusia-Ucrania, Misiles ucranianos",
+            "Europa",
             "Mundo",
             "El Comercio"
           ],
@@ -3353,25 +3353,25 @@
       "priority_split": 0,
       "articles": [
         {
-          "id": "4df1ce2cad7a",
+          "id": "0742a0123019",
           "source_id": "elcomercio-peru",
           "source_name": "Peru",
           "provider": "El Comercio",
           "category": "Peru",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Cusco: cientos de toneladas de basura se desplomaron en Haquira, ¿por qué colapsó el único botadero de la ciudad?",
-          "summary": "El deslizamiento de cientos de toneladas de basura ocurrido en Navidad evidencia un problema que arrastra años sin solución. El único botadero de la Ciudad Imperial recibe cerca de 450 toneladas de residuos al día, pese a su limitada vida útil y a las advertencias del OEFA sobre las deficiencias en su manejo.",
-          "body_text": "La tarde del último 25 de diciembre, mientras decenas de camiones compactadores depositaban cientos de toneladas en el ya colapsado botadero de Haquira (Cusco), un deslizamiento sorprendió a trabajadores y vecinos de la zona. Cientos de toneladas de desechos, ubicados en las celdas consignadas con el número 1 y 2, cedieron de pronto, originando un deslizamiento de basura que llegó hasta un área de almacenamiento en la cual no se hallaba personal al momento del hecho. Un internauta logró grabar el hecho, expresando su sorpresa en el vídeo, que captó el momento exacto de la caída de las citadas celdas, cuya basura llegó a cubrir una pista de salida e ingreso de vehículos. UN PROBLEMA SIN RESOLVER El Oefa mantiene bajo fiscalización y medidas preventivas el botadero de Haquira, administrado por la Municipalidad Provincial del Cusco, llegando a dictar ocho medidas de cumplimiento obligatorio —incluyendo estabilización, compactación, cobertura y control/recuperación de lixiviados— tras detectar unas 2,40 hectáreas de residuos expuestos. En el reporte de la visita preventiva a este botadero, realizado en julio último, se consignó una recepción cercana a 450 toneladas diarias (de Cusco y distritos vecinos), vida útil limitada, y afloramiento de lixiviados en zonas sin impermeabilización. Cabe mencionar que, el sitio arrastra intervenciones previas, como la declaratoria de emergencia de 2024 tras informes técnicos del Oefa y órdenes de cobertura, manejo de pozas de lixiviados y control de vectores. La actual gestión municipal no pudo reordenar el ingreso de tanta cantidad de basura a este botadero, tampoco poner en funcionamiento efectivo una planta de tratamiento, valorización y selección de desechos. LA ALERTA DE OEFA En la zona, personal técnico del OEFA realizó vuelo de drones, efectuó estudios de foto gravimetría, y verificó el desplazamiento de más de 16.000 metros cúbicos de residuos sólidos de la plataforma 2 y parte de la plataforma 1 del botadero, que llegaron hasta la poza de lixiviados 8 y cubrieron con residuos sólidos las pozas de lixiviados 5,6 y 7. La finalidad de la acción de supervisión es verificar las circunstancias en las que ocurrió la emergencia ambiental, determinar la magnitud de los daños, evaluar las posibles afectaciones a los componentes ambientales, principalmente al suelo y a los cuerpos de agua de las quebradas adyacentes, así como verificar las acciones de primera respuesta, control y mitigación implementadas por la Municipalidad Provincial de Cusco. Apenas conocido el hecho, el 25 de diciembre, la oficina desconcentrada del OEFA en Cusco solicitó a la Municipalidad Provincial del Cusco reportar la emergencia ambiental en el aplicativo PLUSD. Dicho reporte se concretó y reveló que se habría afectado un área de 8.153 metros cuadrados y 16.306 metros cúbicos de residuos sólidos desprendidos. Como resultado de una acción de supervisión ambiental realizada del 21 al 26 de octubre de 2026, el OEFA dictó ocho medidas preventivas a la Municipalidad Provincial del Cusco, orientadas a garantizar el adecuado manejo de los residuos sólidos y lixiviados, así como a prevenir riesgos e impactos negativos al ambiente. Dos de estas medidas estaban directamente relacionadas con el riesgo de deslizamiento de residuos sólidos en la celda número 2, mediante las cuales se ordenó el retiro de los residuos sólidos acumulados sobre una superficie impermeabilizada con geomembrana, en un área aproximada de 2733 metros cuadrados. La otra medida consistía en la estabilización de la masa de residuos sólidos en un área aproximada de 9.185 metros cuadrados, mediante el reperfilado de taludes, conformación de banquetas, implementación de estructuras de contención u otras soluciones técnicas que garanticen su estabilidad.",
-          "url": "https://elcomercio.pe/peru/cusco/cusco-cientos-de-toneladas-de-basura-se-desploman-en-haquira-por-que-colapso-el-unico-botadero-de-la-ciudad-noticia/",
-          "image_url": "https://elcomercio.pe/resizer/v2/TWRPFEOFMNA45NKO3IO2KZOVHQ.jpg?auth=16ac782a773b929794bdb903ce932eb37bca6822db7429eb2f5b56e98f405e72&width=980&height=528&quality=75&smart=true",
-          "published_at": "2026-12-27T05:01:00Z",
-          "embed_url": "https://elcomercio.pe/peru/cusco/cusco-cientos-de-toneladas-de-basura-se-desploman-en-haquira-por-que-colapso-el-unico-botadero-de-la-ciudad-noticia/",
+          "title": "Fuertes lluvias inundan calles de Tacna y dejan intransitable avenida Cristo Rey",
+          "summary": "Las intensas lluvias registradas en Tacna provocaron inundaciones en diversas calles y avenidas de la ciudad. Uno de los sectores más afectados es la avenida Cristo Rey, ubicada en una zona céntrica, donde la acumulación de agua alcanzó aproximadamente los 50 centímetros y dejó la vía intransitable.",
+          "body_text": "Las intensas lluvias registradas en Tacna desde la tarde del sábado han provocado inundaciones en diversas calles y avenidas de la ciudad, siendo uno de los sectores más afectados la avenida Cristo Rey, ubicada en zona céntrica de la ciudad. Canal N informó que la acumulación de agua alcanzó aproximadamente los 50 centímetros y dejó la vía intransitable. El aniego también perjudica a los vecinos de la zona, debido a que el nivel del agua llegó hasta los límites de las entradas y salidas de sus viviendas. Las precipitaciones comenzaron alrededor de las 3 p. m. del sábado y se prolongaron hasta cerca de las 5 a. m. de este domingo. Como consecuencia, varios tramos de las pistas de la ciudad quedaron cubiertos de agua, formando grandes aniegos. El corresponsal de Canal N en Tacna, tuvo que desplazarse con botas especiales para caminar entre el agua, que cubría prácticamente toda la calzada. Las fuertes precipitaciones vienen generando preocupación por sus posibles efectos en distintas localidades de la región.",
+          "url": "https://elcomercio.pe/peru/tacna/fuertes-lluvias-inundan-calles-de-tacna-y-dejan-intransitable-avenida-cristo-rey-ultimas-noticia/",
+          "image_url": "https://elcomercio.pe/resizer/v2/PKE6XFUTSZHSFKXIIC2QJVMXH4.png?auth=f82ce6ffa21af13adbdceb4be6f0d145b5299864e0ca8e7a2cd2af96401d22e7&width=980&height=528&quality=75&smart=true",
+          "published_at": "2026-12-27T15:12:53Z",
+          "embed_url": "https://elcomercio.pe/peru/tacna/fuertes-lluvias-inundan-calles-de-tacna-y-dejan-intransitable-avenida-cristo-rey-ultimas-noticia/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
-            "Cusco, Botadero de basura, OEFA",
-            "Cusco",
+            "fuertes lluvias, Tacna, inundaciones",
+            "Tacna",
             "Peru",
             "El Comercio"
           ],
@@ -3379,20 +3379,20 @@
           "sort_order": 0
         },
         {
-          "id": "6b8d3cb1a03b",
+          "id": "cda5e9114c0d",
           "source_id": "elcomercio-peru",
           "source_name": "Peru",
           "provider": "El Comercio",
           "category": "Peru",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Dólar BCV hoy, sábado 26 de diciembre: Tipo de cambio y tasa oficial en Venezuela",
-          "summary": "Revisa aquí el valor del dólar según el BCV para la jornada del viernes 25.",
-          "body_text": "Dólar BCV en Venezuela hoy, sábado 26 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
-          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
-          "image_url": "https://elcomercio.pe/resizer/v2/HZNBHGP2YRAU3NO67OQHIWNZJM.png?auth=35309138203a86bcba36012631e8c2820b7b941cbaf739c46dde1f07de59e2f1&width=980&height=528&quality=75&smart=true",
-          "published_at": "2026-12-27T01:27:00Z",
-          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-hoy-revisa-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
+          "title": "Precio del dólar BCV hoy, domingo 27 de diciembre: Revisa la tasa oficial en Venezuela",
+          "summary": "Dólar en Venezuela HOY: Revisa aquí la cotización del dólar en Venezuela según el Banco Central del 27 de diciembre.",
+          "body_text": "Dólar BCV en Venezuela hoy, domingo 27 de diciembre de 2026. ¿Cuál es la cotización más reciente del dólar según el Banco Central de Venezuela (BCV)? Consulta el tipo de cambio del dólar estadounidense en Venezuela y conoce por qué es tan relevante conocer la tasa oficial del billete. Esta equivalencia económica ayuda a establecer valores similares entre ambos billetes. La tasa oficial asignada al dólar BCV se emplea para, así, con su cotización, facilitar el flujo de la economía y sus valores entre billetes de distintos países. En este caso, Estados Unidos y Venezuela. Con esta cotización oficial y su equivalencia se podrán realizar pagos de diferentes índoles, desde pagos de la canasta básica hasta otros servicios. El Banco Central de Venezuela ha señalado que el precio del dólar que ofrece se establece como un promedio ponderado de otras cotizaciones financieras. Con la finalidad de encontrar una equivalencia más precisa al mercado bolivariano. El dólar BCV se cotiza en Bs. 949,22 según la tasa del Banco Central de Venezuela.",
+          "url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
+          "image_url": "https://elcomercio.pe/resizer/v2/FHSUBSCEARC6HLWRN6YTIIVRKE.png?auth=574052be92432a54dd55cefbd68e1de9d3307c4caff735feb881d5d5525af02d&width=980&height=528&quality=75&smart=true",
+          "published_at": "2026-12-27T14:58:13Z",
+          "embed_url": "https://elcomercio.pe/respuestas/venezuela/precio-del-dolar-bcv-tipo-de-cambio-y-tasa-oficial-en-venezuela-bitcoin-dolartoday-tdpe-noticia/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -3664,6 +3664,30 @@
       "priority_split": 0,
       "articles": [
         {
+          "id": "acc866fd1788",
+          "source_id": "techcrunch-latest",
+          "source_name": "TechCrunch",
+          "provider": "TechCrunch",
+          "category": "Tech",
+          "surface": "newsroom",
+          "source_kind": "story",
+          "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield | TechCrunch",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "body_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000. But the remaining 180 startups all blew us away, too, in their respective categories. They each competed in their own pitch competition. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special. What it does: Alithea Bio is working on methods to create cancer vaccines. Why it’s noteworthy: The platform uses unique mass spectrometry and AI to help researchers compare potential immunotherapies with peptides found on healthy tissue. What it does: Apertum Neuroscience is developing a noninvasive approach to help medicines reach the central nervous system. Why it’s noteworthy: Its approach focuses on the blood-brain barrier, with a goal of better delivering drug candidates without redesigning the molecules. What it does: BioTrillion uses a smartphone camera and AI to estimate vital signs and other health indicators from a short selfie video. Why it’s noteworthy: A camera-based check could let people take repeat measurements with the phone they already own and allow measurement during times and activities beyond a doctor’s visit/clinical setting. What it does: BRAIV is building an AI-powered drug-prescribing platform to help clinicians choose psychiatric medications. Why it’s noteworthy: It draws on past patient outcomes to reduce trial-and-error rounds of prescriptions. What it does: ChemT Biotechnology uses AI to help drugmakers model and understand the cells used in biologics production.",
+          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "published_at": "2026-12-27T15:00:00Z",
+          "embed_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png",
+          "play_mode": "iframe",
+          "article_type": "video",
+          "tags": [
+            "Tech",
+            "TechCrunch"
+          ],
+          "is_live": true,
+          "sort_order": 0
+        },
+        {
           "id": "1088c21ad796",
           "source_id": "techcrunch-latest",
           "source_name": "TechCrunch",
@@ -3685,7 +3709,7 @@
             "TechCrunch"
           ],
           "is_live": true,
-          "sort_order": 0
+          "sort_order": 1
         },
         {
           "id": "dd7a0d337166",
@@ -3709,7 +3733,7 @@
             "TechCrunch"
           ],
           "is_live": true,
-          "sort_order": 1
+          "sort_order": 2
         },
         {
           "id": "a2c63a5590a1",
@@ -3733,7 +3757,7 @@
             "TechCrunch"
           ],
           "is_live": false,
-          "sort_order": 2
+          "sort_order": 3
         },
         {
           "id": "66f30a4bb19f",
@@ -3757,30 +3781,6 @@
             "TechCrunch"
           ],
           "is_live": true,
-          "sort_order": 3
-        },
-        {
-          "id": "36ebc8e99fdd",
-          "source_id": "techcrunch-latest",
-          "source_name": "TechCrunch",
-          "provider": "TechCrunch",
-          "category": "Tech",
-          "surface": "newsroom",
-          "source_kind": "story",
-          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield | TechCrunch",
-          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-          "body_text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000. But the remaining 180 startups all blew us away, too, in their respective categories. They each competed in their own pitch competition. Here is the full list of the food/agtech and clean energy Startup Battlefield 200 selectees, along with a note on what makes them special. What it does: Canopii builds autonomous greenhouses that can grow organic produce near the stores and customers that buy it. Why it’s noteworthy: It’s working on greenhouses small enough to fit into a variety of local supply chains yet productive enough to justify the cost of automating farmwork. What it does: Delight Food develops plant-based meat alternatives by engineering the structure of dietary fiber. Why it’s noteworthy: Its approach uses fiber to create various textures so that plant-based ingredients better mimic various foods. What it does: GreenBox builds and operates solar-powered walk-in cold rooms for produce markets and farming communities. Why it’s noteworthy: This African startup is creating an affordable and clean energy solution to extend the shelf life of perishable crops. What it does: Krokos Bio grows plant cells in bioreactors to produce botanical ingredients. Why it’s noteworthy: Krokos Bio is targeting rare botanicals, like saffron, where yields and quality are unpredictable and prices can be high. What it does: Muju Earth makes biodegradable capsules designed to loosen compacted soil from within. Why it’s noteworthy: Farmers can plant these self-described autonomous aeration capsules like a seed, which aims to help air and water flow as crops grow.",
-          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-26T15:00:00Z",
-          "embed_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png",
-          "play_mode": "iframe",
-          "article_type": "video",
-          "tags": [
-            "Tech",
-            "TechCrunch"
-          ],
-          "is_live": false,
           "sort_order": 4
         },
         {
@@ -3962,7 +3962,7 @@
           "source_kind": "story",
           "title": "Om Sportbladet",
           "summary": "Om Sportbladet",
-          "body_text": "Besöksadress: Västra Järnvägsgatan 21, Stockholm Kontakt: förnamn.efternamn@aftonbladet.se Support/Kundservie: https://support.aftonbladet.se Org.nr: 556100-1123 Momsregistreringsnr: SE 556100-112301 © Aftonbladet Hierta AB MMS/SMS: 71000 E-post: tipsa@aftonbladet.se Telefon: 08-411 11 11 Tipsa krypterat via Secure Drop Aftonbladet har funnits sedan Lars Johan Hierta startade tidningen år 1830. Vi har som vision att göra Sverige lite bättre, världen lite mer begriplig och livet lite enklare. Lars Johan Hierta är Aftonbladets grundare och en pionjär inom den svenska journalistiken och tryckfriheten. Han ville väcka folkets vilja till ett större deltagande i samhällsarbetet. Han ville granska makten, utmana de styrande och avslöja missförhållanden. Men han ville också informera – och inte minst underhålla. I den andan har vi verkat sedan 1830. Vi fortsätter göra det varje dag. Aftonbladet ägs till 91 procent av den norska mediekoncernen Schibsted och till 9 procent av Landsorganisationen i Sverige, LO . LO har vetorätt när det gäller att tillsätta Aftonbladets politiske chefredaktör, men har inget inflytande över journalistiken. Aftonbladets ledarsida beskriver sig som ”oberoende socialdemokratisk”, men nyhetsredaktionen har ingen politisk färg. På Aftonbladet skiljer vi på nyhetsjournalistiken och åsiktsjournalistiken. På Aftonbladet jobbar ett hundratal journalister, både med nyheter och opinion. Klicka här för att se några av våra mest framstående profiler. Gör dig redo för 2027 – nu är det upp till 50% rabatt hos Gymgrossisten!",
+          "body_text": "Besöksadress: Västra Järnvägsgatan 21, Stockholm Kontakt: förnamn.efternamn@aftonbladet.se Support/Kundservie: https://support.aftonbladet.se Org.nr: 556100-1123 Momsregistreringsnr: SE 556100-112301 © Aftonbladet Hierta AB MMS/SMS: 71000 E-post: tipsa@aftonbladet.se Telefon: 08-411 11 11 Tipsa krypterat via Secure Drop Aftonbladet har funnits sedan Lars Johan Hierta startade tidningen år 1830. Vi har som vision att göra Sverige lite bättre, världen lite mer begriplig och livet lite enklare. Lars Johan Hierta är Aftonbladets grundare och en pionjär inom den svenska journalistiken och tryckfriheten. Han ville väcka folkets vilja till ett större deltagande i samhällsarbetet. Han ville granska makten, utmana de styrande och avslöja missförhållanden. Men han ville också informera – och inte minst underhålla. I den andan har vi verkat sedan 1830. Vi fortsätter göra det varje dag. Aftonbladet ägs till 91 procent av den norska mediekoncernen Schibsted och till 9 procent av Landsorganisationen i Sverige, LO . LO har vetorätt när det gäller att tillsätta Aftonbladets politiske chefredaktör, men har inget inflytande över journalistiken. Aftonbladets ledarsida beskriver sig som ”oberoende socialdemokratisk”, men nyhetsredaktionen har ingen politisk färg. På Aftonbladet skiljer vi på nyhetsjournalistiken och åsiktsjournalistiken. På Aftonbladet jobbar ett hundratal journalister, både med nyheter och opinion. Klicka här för att se några av våra mest framstående profiler.",
           "url": "https://www.aftonbladet.se/a/zpKAO/om-sportbladet",
           "image_url": "https://aftonbladet.se/monorepo-api/og/zpKAO.png",
           "published_at": "2017-05-23T12:54:15Z",
@@ -4012,7 +4012,7 @@
           "source_kind": "story",
           "title": "Om Aftonbladet – kontakt och redaktionell policy",
           "summary": "Om Aftonbladet – kontakt och redaktionell policy",
-          "body_text": "Tjänstgörande redaktör: Love Isakson Svensén , Kajsa Sjödin och Nils Höglander Stf ansvariga utgivare: Eric Rosén och Magnus Herbertsson Redaktionschef: Karin Schmidt Här kan du se Aftonbladets hela ledningsgrupp och redaktionsledning. Support/kundservice inklusive Plus: 08-725 25 25 (09–15 från 1 mars 2025) Support/kundservice: https://support.aftonbladet.se Frågor om tidningsprenumeration: www.aftonbladet.se/preninfo eller 08-725 20 70 (vardagar 08–15) Söker du en specifik medarbetare? Mejla enligt mallen: fornamn.efternamn@aftonbladet.se Har du ett extra känsligt tips? Tipsa krypterat via Secure Drop Vill du jobba på Aftonbladet? Klicka här. Besöksadress: Kungsbron 13, Stockholm Org.nr: 556100-1123 Momsregistreringsnr: SE 556100-112301 © Aftonbladet Hierta AB Aftonbladet har funnits sedan Lars Johan Hierta startade tidningen år 1830. Vi har som vision att göra Sverige lite bättre, världen lite mer begriplig och livet lite enklare. Lars Johan Hierta är Aftonbladets grundare och en pionjär inom den svenska journalistiken och tryckfriheten. Han ville väcka folkets vilja till ett större deltagande i samhällsarbetet. Han ville granska makten, utmana de styrande och avslöja missförhållanden. Men han ville också informera – och inte minst underhålla. I den andan har vi verkat sedan 1830. Vi fortsätter göra det varje dag. Aftonbladet Hierta Aktiebolag ägs till 91 procent av den norska mediekoncernen Schibsted med moderbolaget Schibsted Media AS, vars yttersta ägare är Stiftelsen Tinius (verkliga huvudmän, enligt definitionen i artikel 3.6 i direktiv (EU) 2015/849, är styrelseledamöterna i Stiftelsen, vid var tid redovisade här: https://www.tinius.com/en/the-board ) och till 9 procent av Landsorganisationen i Sverige, LO. LO har vetorätt när det gäller att tillsätta Aftonbladets politiska chefredaktör, men har inget inflytande över journalistiken. Aftonbladets ledarsida beskriver sig som ”oberoende socialdemokratisk”, men nyhetsredaktionen har ingen politisk färg.",
+          "body_text": "Tjänstgörande redaktör: Sandra Christensen , Amanda Niklasson och Nils Höglander Stf ansvariga utgivare: Eric Rosén och Magnus Herbertsson Redaktionschef: Karin Schmidt Här kan du se Aftonbladets hela ledningsgrupp och redaktionsledning. Support/kundservice inklusive Plus: 08-725 25 25 (09–15 från 1 mars 2025) Support/kundservice: https://support.aftonbladet.se Frågor om tidningsprenumeration: www.aftonbladet.se/preninfo eller 08-725 20 70 (vardagar 08–15) Söker du en specifik medarbetare? Mejla enligt mallen: fornamn.efternamn@aftonbladet.se Har du ett extra känsligt tips? Tipsa krypterat via Secure Drop Vill du jobba på Aftonbladet? Klicka här. Besöksadress: Kungsbron 13, Stockholm Org.nr: 556100-1123 Momsregistreringsnr: SE 556100-112301 © Aftonbladet Hierta AB Aftonbladet har funnits sedan Lars Johan Hierta startade tidningen år 1830. Vi har som vision att göra Sverige lite bättre, världen lite mer begriplig och livet lite enklare. Lars Johan Hierta är Aftonbladets grundare och en pionjär inom den svenska journalistiken och tryckfriheten. Han ville väcka folkets vilja till ett större deltagande i samhällsarbetet. Han ville granska makten, utmana de styrande och avslöja missförhållanden. Men han ville också informera – och inte minst underhålla. I den andan har vi verkat sedan 1830. Vi fortsätter göra det varje dag. Aftonbladet Hierta Aktiebolag ägs till 91 procent av den norska mediekoncernen Schibsted med moderbolaget Schibsted Media AS, vars yttersta ägare är Stiftelsen Tinius (verkliga huvudmän, enligt definitionen i artikel 3.6 i direktiv (EU) 2015/849, är styrelseledamöterna i Stiftelsen, vid var tid redovisade här: https://www.tinius.com/en/the-board ) och till 9 procent av Landsorganisationen i Sverige, LO. LO har vetorätt när det gäller att tillsätta Aftonbladets politiska chefredaktör, men har inget inflytande över journalistiken. Aftonbladets ledarsida beskriver sig som ”oberoende socialdemokratisk”, men nyhetsredaktionen har ingen politisk färg.",
           "url": "https://www.aftonbladet.se/a/LOlQ4/om-aftonbladet",
           "image_url": "https://akamai.vgc.no/v2/images/11bc7a56-7cf1-4ae6-9bd3-f357872611de?fit=crop&h=675&upscale=true&w=1200&s=344ab4ad89686c61ce5a66acae91e9391538ec39",
           "published_at": "2016-10-19T09:09:17Z",
@@ -4045,20 +4045,20 @@
       "priority_split": 0,
       "articles": [
         {
-          "id": "6580274daa7b",
+          "id": "db42ee7c5682",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Serbien går till val – nu har Vallokalerna öppnat",
-          "summary": "Omkring sex och en halv miljon får rösta när Serbien väljer president på söndagen.",
-          "body_text": "Omkring sex och en halv miljon får rösta när Serbien väljer president på söndagen. Valet kommer efter en turbulent höst – inte minst på grund av den dödliga explosionen i en fabrik i mitten av december. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Vallokalerna öppnades klockan 07 lokal tid. Valet väntas sluta med ännu en seger för Studentlistan som vann parlamentsvalet i oktober och därmed satte punkt för den auktoritäre Aleksandar Vucic många år vid makten. Partiets presidentkandidat är 65-årige kemiprofessorn Radomir Saicic. Hans står mot Socialistpartiets ledare Ivica Dacic och affärsmannen Bogoljub Karic. Om ingen kandidat får mer än 50 procent av rösterna väntar en andra valomgång. Presidenten har en mandatperiod på fem år och får sitta i högst två mandatperioder. Rollen har begränsade befogenheter, även om Vucic anklagas för att ha tänjt på gränserna. Expressen erbjuder möjligheten att kommentera artiklar. Vi tar bort inlägg som vi bedömer är olämpliga. Kommentarer granskas inte i förväg. Kommentarerna omfattas inte av utgivaransvaret enligt yttrandefrihetslagen och de är inte heller en del av den grundlagsskyddade databasen expressen.se Detta är en nyhetsartikel. Expressen granskar, avslöjar och ger dig senaste nyheterna på ett sakligt sätt. Mer om oss här. Vill du tipsa oss om något? Skicka in det här!",
-          "url": "https://www.expressen.se/nyheter/varlden/vallokalerna-oppna-i-serbien/",
-          "image_url": "https://static.bonniernews.se/images/a7/45/a745f4b1ef4446cc8b173ae0c764744a/16x9/original.jpg",
-          "published_at": "2026-12-27T07:17:01Z",
-          "embed_url": "https://www.expressen.se/nyheter/varlden/vallokalerna-oppna-i-serbien/",
+          "title": "Prins Daniels nya miljonregn",
+          "summary": "Prins Daniel har plockat ut runt 40 miljoner ur sitt bolag Fornwij AB sedan 2015. Nyligen var det dags igen.",
+          "body_text": "Nyligen plockade han återigen ut flera miljoner ur sitt företag. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Prins Daniel driver framgångsrikt flera företag vid sidan om sina kungliga uppdrag. Ägandet finns samlat i Fornwij AB, som har sett stora monetära framgångar. Sedan 2015 har han tagit ut utdelningar på omkring 40 miljoner kronor ur bolaget. Då anmälde företaget att det delat ut 2,5 miljoner i vinst till sin enda ägare: prins Daniel, vilket Svensk Dam var först med att rapportera. Beslutet togs i juli, bara några månader efter årsstämman i maj, då prins Daniel tog ut en vinst på 2,5 miljoner. Även i februari tog prins Daniel ut lika mycket: 2,5 miljoner. Totalt har prins Daniel alltså tagit ut 7,5 miljoner i vinst ur Fornwij AB under 2026. – Vi är glada över vår positiva utveckling. Vi försöker att vara väldigt långsiktiga för att få god avkastning. Det går upp och ned, vissa år är bättre, andra sämre, har Jan Lindman, hovets ekonomichef och ordförande i Fornwij AB, tidigare sagt till Expressen. Februari: 2,5 miljoner (vinst från 2024) Prins Daniels engagemang genom Fornwij AB finns främst inom träning och hälsa. Via bolaget Lapada, som han äger till 70 procent, äger han fortfarande 30 procent av det exklusiva gymmet Master Training, som han en gång grundade. Det var också där han träffade kronprinsessan Victoria. Hovet lämnar inga ytterligare kommentarer om den nya vinstutdelningen, med hänvisning till att prins Daniels bolag tillhör ”den privata sfären”.",
+          "url": "https://www.expressen.se/nyheter/kungligt/prins-daniel-plockar-ut-miljoner-ur-foretaget-igen/",
+          "image_url": "https://static.bonniernews.se/images/c3/b3/c3b3c863a71247329191699670d506bd/16x9/original.png",
+          "published_at": "2026-12-27T14:54:11Z",
+          "embed_url": "https://www.expressen.se/nyheter/kungligt/prins-daniel-plockar-ut-miljoner-ur-foretaget-igen/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4069,20 +4069,20 @@
           "sort_order": 0
         },
         {
-          "id": "27d4d780e9e1",
+          "id": "ec006e3c4675",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Ambulanspersonal nekades polishjälp",
-          "summary": "Personalen i en ambulans på utryckning i Sundbyberg under natten till juldagen hotades av en knivbeväpnad man.",
-          "body_text": "Personalen i en ambulans på utryckning i Sundbyberg under natten till juldagen hotades av en knivbeväpnad man. Det skedde sedan ambulansen före händelsen nekats poliseskort, rapporterar P4 Stockholm . Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. – Det har begärts polis och det har inte disponerats polis förrän det blir ett faktiskt överfall, säger huvudskyddsombudet Emil Skoglund till kanalen. Personalen tog skydd i sitt fordon och klarade sig utan skador. Knivmannen greps i närheten. Emil Skoglund beskriver hur ambulanspersonal rutinmässigt åker till patienter med bristfällig information, utan tillgång till exempelvis patientjournaler. – Vi har ingen möjlighet att läsa på någonting, vi åker i blindo hela tiden. Enligt SOS Alarm kände polisen till mannen i fråga och det var polisens bedömning att det inte behövdes poliseskort, uppger P4 Stockholm. Detta är en nyhetsartikel. Expressen granskar, avslöjar och ger dig senaste nyheterna på ett sakligt sätt. Mer om oss här. Vill du tipsa oss om något? Skicka in det här!",
-          "url": "https://www.expressen.se/nyheter/sverige/ambulanspersonal-hotades-hade-nekats-polishjalp/",
-          "image_url": "https://static.bonniernews.se/images/95/a3/95a32a447bfd49ee83ca5bcddb687f82/16x9/original.jpg",
-          "published_at": "2026-12-27T07:00:10Z",
-          "embed_url": "https://www.expressen.se/nyheter/sverige/ambulanspersonal-hotades-hade-nekats-polishjalp/",
+          "title": "Polisanställd död – skjuten i villaområde",
+          "summary": "En av de döda efter skjutningen i Tallkrogen var polisanställd. Rikspolischefen bekräftar att den döda va civilt anställd – men tror inte att det är ett motiv",
+          "body_text": "Två personer sköts till döds vid en villa i södra Stockholm. Nu bekräftar rikspolischefen att en av de döda var civilanställd hos polisen. – Vi tror inte att anställningen är en del av anledningen, säger Ola Österling, polisens presstalesperson. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Strax efter klockan 03 under natten mot söndagen hördes flera skott i ett villaområde i Tallkrogen i södra Stockholm . Polisen meddelade sedan att två personer, som var över 18 år, dött i skjutningen. I en kommentar till Expressen bekräftar rikspolischefen Petra Lundh och biträdande rikspolischef Stefan Hector att en av de döda var civilanställd hos polisen. Medarbetaren var anställd hos en av polisens nationella avdelningar och var inte i tjänst vid skjutningen. ”Våra tankar går till de anhöriga och till våra kolleger som berörs av det som har hänt” , skriver rikspolischefen Petra Lundh och biträdande rikspolischef Stefan Hector i en kommentar. Även justitieminister Gunnar Strömmer har nåtts av uppgifterna. ”Jag har också varit i kontakt med rikspolischef Petra Lundh och djupt beklagat det inträffade,” skriver han i ett sms till Expressen. Offrets polisanställning är inte en del motivet, tror polisen.",
+          "url": "https://www.expressen.se/nyheter/sverige/en-av-de-doda-i-villaskjutningen-var-polisanstalld/",
+          "image_url": "https://static.bonniernews.se/images/5a/8c/5a8c4e6f976c4936977b4236cda95d66/16x9/original.jpg",
+          "published_at": "2026-12-27T13:51:57Z",
+          "embed_url": "https://www.expressen.se/nyheter/sverige/en-av-de-doda-i-villaskjutningen-var-polisanstalld/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4093,20 +4093,20 @@
           "sort_order": 1
         },
         {
-          "id": "1ae5f6b77085",
+          "id": "4e7b54745877",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Hizbollah bekräftar: Topp dödad i attack",
-          "summary": "Den Iranstödda shiamilisen Hizbollah bekräftar att dess militära stabschef dödats i en israelisk attack.",
-          "body_text": "Den Iranstödda shiamilisen Hizbollah bekräftar att dess militära stabschef dödats i en israelisk attack. Efter beskedet har söndagens blockad av vägar till flygplatsen ställts in för att ge anhöriga möjlighet att sörja. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Israel utförde en attack i Libanon på annandagskvällen med stabschefen Bilal Abu Issa som måltavla. Det dröjde till omkring klockan 05 innan dödsbudet kom. Hizbollah upphäver med anledning av händelsen de blockader som gjort att flygtrafiken till och från Beiruts flygplats stoppats. De skulle ha fortsatt på söndagen. Redan på lördagen blockerade Hizbollah-anhängare vägar till flygplatsen, vilket gjorde att flygtrafiken på söndagsmorgonen stoppades. Stoppet gäller mellan klockan 6 på morgonen och klockan 12 på dagen lokal tid, enligt ett uttalande från flygplatsen. Anledningen uppges vara att personal inte kan ta sig fram då demonstranter blockerar vägarna till flygplatsen. Anhängare har bland annat satt eld på däck och dumpat bråte på vägarna. Israel och Hizbollah ingick en vapenvila i juni, men Israel ockuperar fortsatt en stor del av södra Libanon och har meddelat att man inte tänker dra sig tillbaka förrän Hizbollah avväpnats, vilket shiamilisen har avvisat. Expressen erbjuder möjligheten att kommentera artiklar. Vi tar bort inlägg som vi bedömer är olämpliga. Kommentarer granskas inte i förväg. Kommentarerna omfattas inte av utgivaransvaret enligt yttrandefrihetslagen och de är inte heller en del av den grundlagsskyddade databasen expressen.se Detta är en nyhetsartikel. Expressen granskar, avslöjar och ger dig senaste nyheterna på ett sakligt sätt. Mer om oss här. Vill du tipsa oss om något? Skicka in det här!",
-          "url": "https://www.expressen.se/nyheter/varlden/hizbollah-bekraftar-toppens-dod-avslutar-blockad/",
-          "image_url": "https://www.expressen.se/images/logotype-for-sharing.png",
-          "published_at": "2026-12-27T05:36:14Z",
-          "embed_url": "https://www.expressen.se/nyheter/varlden/hizbollah-bekraftar-toppens-dod-avslutar-blockad/",
+          "title": "Grönlands diss: Nej, nej, nej, nej",
+          "summary": "Trump vill föra samtal mellan Washington och Nuuk. Men det vill inte Grönland. Premiärministern Jens-Frederik Nielsen har tackat nej – fyra gånger.",
+          "body_text": "Trump har velat föra samtal mellan Washington och Nuuk. Premiärministern Jens-Frederik Nielsen tackade nej – fyra gånger. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Relationen mellan Grönland och USA har varit ansträngd de senaste åren. Trump har flera gånger sagt att han vill att den arktiska ön ska bli amerikansk – och lika många gånger har Grönland sagt nej. Samtidigt har den amerikanska presidenten upprepade gånger försökt få till ett direkt samtal med Grönlands premiärminister Jens-Frederik Nielsen. Men Nielsen har inte varit lika sugen på det, berättar han nu själv i en intervju med Politiken . – När jag berättade för mina europeiska kolleger att jag hade tackat nej till ett samtal med presidenten höll de på att ramla av stolen. Sedan sa jag till dem att jag inte bara gjorde det en gång. Jag gjorde det fyra gånger, säger han till den danska tidningen. Första gången Trump kontaktade honom var under våren 2025, kort efter att Nielsen blivit vald till premiärminister i det grönländska parlamentsvalet. Delvis hade Nielsen ”fullt upp” med regeringsförhandlingar efter parlamentsvalet. Den största anledningen var dock Grönlands konstitutionella förpliktelser att alltid konsultera Köpenhamn i utrikespolitiska frågor. Samtalet mellan Trump och Nielsen hade alltså inte kunnat handla om utrikespolitik. – Vi hade kunnat prata om många andra saker, men jag tyckte inte att det var lämpligt i den aktuella situationen, säger han.",
+          "url": "https://www.expressen.se/nyheter/varlden/gronland-har-dissat-trump--fyra-ganger-/",
+          "image_url": "https://static.bonniernews.se/images/bc/40/bc40285c01a34318bf1a7ceb89a18c64/16x9/original.png",
+          "published_at": "2026-12-27T12:33:06Z",
+          "embed_url": "https://www.expressen.se/nyheter/varlden/gronland-har-dissat-trump--fyra-ganger-/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4117,20 +4117,20 @@
           "sort_order": 2
         },
         {
-          "id": "7f4369eb9140",
+          "id": "9fae02e4cb8c",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Därför mördade John och Camilla Arvidsson sin hyresvärd • Dokumentär om mordet på Göran",
-          "summary": "Pensionären Göran Gotthold, 74, hyr ut ett hus på sin gård utanför Luleå till sin systerdotter Camilla Arvidsson, 53, och hennes man John Arvidsson, 60 – men de hamnar snart i en grannfejd. Det slutar med att han mördas – och eldas upp. I Expressens exklusiva dokumentär ”Fallet Göran” avslöjas nu polisens och åklagarnas viktigaste bevis i mordrättegången: Hemliga video- och ljudinspelningar från dolda övervakningskameror. Se dokumentären nedan.",
-          "body_text": "Pensionären Göran Gotthold, 74, hyr ut ett hus på sin gård utanför Luleå till sin systerdotter Camilla Arvidsson, 53, och hennes man John Arvidsson, 60 – men de hamnar snart i en grannfejd. Det slutar med att han mördas – och eldas upp. I Expressens exklusiva dokumentär ”Fallet Göran” avslöjas nu polisens och åklagarnas viktigaste bevis i mordrättegången: Hemliga video- och ljudinspelningar från dolda övervakningskameror. 3 månader gratis. Därefter ordinarie pris 99 kr/mån tillsvidare. Ingen bindningstid. Pia Salming om ångern • Berättar om dejtinglivet Vendela Kirsebom om ”mörkaste tiden i livet” Oskuld vid 37 – tillfredsställer nu svenska kvinnor OS-hjältens familjekonflikt • Nya livet – 42 mil från kärleken MINIDOKUMENTÄR: Från pedofil till misstänkt ritualmördare Läsning och dokumentärer du inte får missa",
-          "url": "https://www.expressen.se/nyheter/krim/grannstriden-bakom--mordet-pa-goran-gotthold/",
-          "image_url": "https://static.bonniernews.se/images/34/ab/34abf97e83fe4fcd9fb08639b7f1d9a7/16x9/original.jpg",
-          "published_at": "2026-12-27T04:00:00Z",
-          "embed_url": "https://www.expressen.se/nyheter/krim/grannstriden-bakom--mordet-pa-goran-gotthold/",
+          "title": "Försening på Ringhals – återstart uppskjuten",
+          "summary": "Återstarten av reaktor 3 vid Ringhals kärnkraftverk blir försenad, rapporterar Hallands Nyheter.",
+          "body_text": "Återstarten av reaktor 3 vid Ringhals kärnkraftverk blir försenad, rapporterar Hallands Nyheter. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Reaktorn har stått stilla sedan i början av maj på grund av underhåll. Planerat datum för återstart var den 28 december, men uppstarten har blivit fördröjd och sker i stället den 30 december. – Anläggningen har stått still under ett antal månader och det gör att det är mycket tester som ska göras. Så det tar lite längre tid än beräknat helt enkelt, säger Anna Collin, presschef på Ringhals, till tidningen. Detta är en nyhetsartikel. Expressen granskar, avslöjar och ger dig senaste nyheterna på ett sakligt sätt. Mer om oss här. Vill du tipsa oss om något? Skicka in det här!",
+          "url": "https://www.expressen.se/nyheter/sverige/aterstart-av-ringhals-3-forsenas/",
+          "image_url": "https://static.bonniernews.se/images/06/e2/06e2d6ef1b8247c98c96bae0a68f36a9/16x9/original.jpg",
+          "published_at": "2026-12-27T12:25:33Z",
+          "embed_url": "https://www.expressen.se/nyheter/sverige/aterstart-av-ringhals-3-forsenas/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4139,6 +4139,30 @@
           ],
           "is_live": true,
           "sort_order": 3
+        },
+        {
+          "id": "0e964574c645",
+          "source_id": "expressen-senaste",
+          "source_name": "Senaste nytt",
+          "provider": "Expressen",
+          "category": "Senaste",
+          "surface": "newsroom",
+          "source_kind": "story",
+          "title": "Udda taktiken – för att undvika drönare",
+          "summary": "Längs frontlinjen klär ryska soldater ut sig till kvinnor för att undvika ukrainska drönare. Det uppger Nadija Nehra, 76, som nyligen evakuerats från ockuperade Olesjky. – Soldaterna var naturligtvis rädda i sina militäruniformer. Så de bytte om, säger hon till The Guardian.",
+          "body_text": "Längs frontlinjen klär ryska soldater ut sig till kvinnor för att undvika ukrainska drönare. Det uppger Nadija Nehra, 76, som nyligen evakuerats från ockuperade Olesjky. – Soldaterna var naturligtvis rädda i sina militäruniformer. Så de bytte om, säger hon till The Guardian . Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Chersonregionen, där Olesjky ligger, är ett av områdena som ockuperades när Ryssland inledde sin fullskaliga invasion 2022. Där bodde 76-åriga ukrainskan Nadija Nehra. Till The Guardian beskriver hon hur den tidigare lugna staden förvandlades till ett rasande slagfält. Regionens huvudstad Cherson, som ligger runt fem kilometer från Olesjky, bombades ständigt av ryska drönare. Samtidigt jagades de från luften av ukrainska drönare. De ryska soldaterna som befann sig i Olesjky begav sig främst ut när det mörknat i civil klädsel – ibland förklädda till kvinnor, berättar hon. – Drönare flög ständigt över huvudet och tittade dag och natt. Soldaterna var naturligtvis rädda i sina militäruniformer. Så de bytte om. Det hände till och med att de bar kvinnokläder, säger hon. Under året har det haglat med rapporter om hungersnöd och karga levnadsförhållanden i den ryskockuperade staden Olesjky, som ligger i Chersonregionen i södra Ukraina. I slutet på oktober uppgav Vita huset att Melania Trump medlat fram en tillfällig vapenvila för att evakuera invånare och leverera förnödenheter. Nadija Nehra var en av de hundratals invånarna som kunde evakueras i samband med vapenvilan.",
+          "url": "https://www.expressen.se/nyheter/varlden/ryska-soldater-undviker-dronare-i-kvinnoklader/",
+          "image_url": "https://static.bonniernews.se/images/1d/89/1d8992fa32534fa2b2fcd7d6306a4abe/16x9/original.png",
+          "published_at": "2026-12-27T11:39:04Z",
+          "embed_url": "https://www.expressen.se/nyheter/varlden/ryska-soldater-undviker-dronare-i-kvinnoklader/",
+          "play_mode": "page_iframe",
+          "article_type": "text",
+          "tags": [
+            "Senaste",
+            "Expressen"
+          ],
+          "is_live": true,
+          "sort_order": 4
         },
         {
           "id": "75d9b00169bb",
@@ -4150,35 +4174,11 @@
           "source_kind": "story",
           "title": "Skottlossning vid villa i Tallkrogen i Stockholm",
           "summary": "En skottlossning har ägt rum i södra Stockholm. Det pågår en stor polisinsats med många enheter.",
-          "body_text": "En skottlossning har ägt rum vid en villa i södra Stockholm. – Det var fler personer där än de som träffades, säger Daniel Wikdahl på polisen. Polisen vill inte gå in på de skjutnas kön eller ålder, men det ska inte röra sig om barn. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Strax efter klockan 03.00 natten till söndag larmades polisen om en skjutning vid en villa i Tallkrogen i södra Stockholm. En stor insats med många polisenheter inleddes i villaområdet. – Det rör sig om en skjutning. Om det har varit helt och hållet inomhus eller om det även har varit utomhus kan hag inte svara på just nu, säger Daniel Wikdahl på Stockholmspolisen. Vid klockan 06 uppger polisen att två personer har dött efter att ha träffats under skottlossningen. Polisen vill inte gå in på om målsägarna bodde i villan. – Jag kan säga att det inte är barn som det handlar om, säger polisens presstalesman Daniel Wikdahl till TT. Var det fler personer i villan när det inträffade? – Ja, det var fler personer där än de som än de som träffades och sen avled. Men jag går just nu inte in på hur många, säger David Wikdahl vid 06-tiden. Händelsen utreds som misstänkt mord och grovt vapenbrott. Polisen vill inte kommentera om någon har gripits i ärendet.",
+          "body_text": "I natt sköts två personer till döds vid en villa i södra Stockholm. Två män har anhållits misstänkta för mord. – Vi tror att man har bankat på och sedan har man skjutit, säger Ola Österling, presstalesperson för Stockholmspolisen. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Strax efter klockan 03.00 natten till söndag larmades polisen om en skjutning vid en villa i Tallkrogen i södra Stockholm. En stor insats med många polisenheter inleddes i villaområdet. – Vi tror att man har bankat på och sedan skjutit in i fastigheten, säger Ola Österling på Stockholmspolisen. Vid klockan 06 uppger polisen att två personer har dött efter att ha träffats under skottlossningen. Polisen vill inte gå in på om målsägarna bodde i villan, eller om det befunnit sig barn där. – Nej, vi kommenterar inte det eller antalet målsägare. Det var ju flera personer som inte träffats av skott i fastigheten. De är också att betrakta som målsägare men vi kommer inte i nuläget att offentliggöra någon exakt ålder på dem eller deras kön, säger Ola Österling. Det finns inget som tyder på att det rör sig om brott i nära relation, uppger polisen. – Vi har ju jobbat med en otroligt stor och omfattande resurs kring det här. Vi har analytiker, underrättelseinhämtare och informationshämtare och vi har brottsförebyggande och alla möjliga i gång på det här. Och vad vi har fått fram där är ju naturligtvis den här frågan jätteviktig men vi kommer inte att offentliggöra detaljer från svaret på det.",
           "url": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm/",
-          "image_url": "https://static.bonniernews.se/images/16/1b/161bc5ed93874b47a2d7b6f77e63d7ca/16x9/original.jpg",
+          "image_url": "https://static.bonniernews.se/images/ec/3f/ec3f8f186a1040d2b509b405e1d9245a/16x9/original.jpg",
           "published_at": "2026-12-27T03:52:33Z",
           "embed_url": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm/",
-          "play_mode": "page_iframe",
-          "article_type": "text",
-          "tags": [
-            "Senaste",
-            "Expressen"
-          ],
-          "is_live": true,
-          "sort_order": 4
-        },
-        {
-          "id": "19c0ccf8d438",
-          "source_id": "expressen-senaste",
-          "source_name": "Senaste nytt",
-          "provider": "Expressen",
-          "category": "Senaste",
-          "surface": "newsroom",
-          "source_kind": "story",
-          "title": "Smällen för Putin – 111 blev till fem",
-          "summary": "2025 kom över 111 leveranser – i år har bara fem kommit. Nordkoreas vapenleveranser till Ryssland har i princip helt upphört. – Detta är en betydande minskning jämfört med tidigare år, säger försvarsexperten Alessio Armenzoni till Bloomberg.",
-          "body_text": "2025 kom över 111 leveranser – i år har bara fem kommit. Nordkoreas vapenleveranser till Ryssland har i princip helt upphört. – Detta är en betydande minskning jämfört med tidigare år, säger försvarsexperten Alessio Armenzoni till Bloomberg . Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. 2024 skrev Nordkorea och Ryssland under ett avtal där båda länderna förband sig att stötta den andre militärt i händelsen av krig. Ryssland, som redan var i krig, fick hjälp direkt. Artilleripjäser, soldater och vapen började skickas till Ryssland. Men i år har leveranserna sinat. Enligt Bloomberg har bara fem leveranser kommit fram under 2026, jämfört med 111 året innan. – Detta är en betydande minskning jämfört med tidigare år, då flera fartyg besökte platsen mer än en gång i månaden. Under 2026 har antalet sådana besök minskat kraftigt, säger försvarsexperten Alessio Armenzoni till Bloomberg . Den troligaste anledningen är att Ryssland slutat förlita sig på traditionella vapen, så som artilleri, och i stället gått över till drönare. – Den rapporterade minskningen av Nordkoreas vapenleveranser till Ryssland, om den bekräftas, kan bero på att drönarnas allt större betydelse i Ukrainakriget har minskat Rysslands relativa beroende av nordkoreanskt artilleri och ammunition, säger militärvetaren Lami Kim till tidningen. Ryssland har på kort tid börjat använda sig allt mer av drönaren Geran-5, en drönare som förändrat krigföringen i Ukraina. Den har en topphastighet på drygt 600 kilometer i timmen och är utrustad med en jetmotor, något som gör att den är svår att skjuta ner för Ukraina. Så sent som i november sprängde Ukraina ett av fartygen som använts för vapenleveranser utanför Libyens kust.",
-          "url": "https://www.expressen.se/nyheter/varlden/kims-drag-har-slutat-skicka-vapen-till-putin/",
-          "image_url": "https://static.bonniernews.se/images/41/d7/41d7ab0630784ad59806097abd901933/16x9/original.png",
-          "published_at": "2026-12-26T13:39:24Z",
-          "embed_url": "https://www.expressen.se/nyheter/varlden/kims-drag-har-slutat-skicka-vapen-till-putin/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4189,20 +4189,20 @@
           "sort_order": 5
         },
         {
-          "id": "0717284575dc",
+          "id": "e82d25f50cf6",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Ex-pastor tog kontroll över flicka – döms för 30 våldtäkter mot barn",
-          "summary": "En tidigare pingstpastor döms till sex års fängelse för 30 fall av våldtäkt mot barn.",
-          "body_text": "”Följ mig jag är en ledare från Gud”, skrev den tidigare pingstpastorn till en LVU-placerad tonårsflicka. Och hon följde honom. De förlovade sig, han tog kontroll över hela hennes hennes liv – och gjorde henne gravid. Nu döms han till sex års fängelse för 30 fall av våldtäkt mot barn. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. En 16-årig LVU-placerad flicka fick kontakt med en man i 50-årsåldern via en bibelstudiegrupp. Mannen började snart styra hennes vardag med strikta religiösa regler och stort inflytande över hennes liv. De förlovade sig, kallade varandra ”min man” och ”min fru”, och han gjorde henne gravid. Tingsrätten anser att de hade en fostransliknande relation och att mannen utnyttjade flickans utsatthet. Han döms till sex års fängelse för våldtäkt mot barn vid minst 30 tillfällen. Flickan har neuropsykiatriska diagnoser och har varit omhändertagen med stöd av lagen om vård av unga, LVU, på grund av våld i familjen och sitt eget beteende. Våren 2025 var hon 16 år och bodde i ett familjehem, långt från sin biologiska familj. Genom sin bror, som var med i en pingstförsamling, fick hon kontakt med en man i 50-årsåldern som ledde en bibelstudiegrupp. Mannen har tidigare varit pastor men var inte det då. De kommunicerade till en början via Snapchat. Sen började han hälsa på henne, både ensam och ihop med hennes familj. Han döpte henne i en sjö. Familjehemsmamman märkte att flickan började leva efter strikta religiösa regler och prata mycket om hur man är en god kristen. Hon upplevdes som personlighetsförändrad och talade i telefon med mannen nästan dygnet runt. Mannen och flickan förlovade sig. I meddelanden kallade de varandra ”min fru” och ”min man”.",
-          "url": "https://www.expressen.se/nyheter/sverige/ex-pastor-tog-kontroll--over-flicka-doms-for--30-valdtakter-mot-barn/",
-          "image_url": "https://static.bonniernews.se/images/f4/5f/f45f5990884140b4ab9ed7f10af6d5af/16x9/original.png",
-          "published_at": "2026-12-26T11:01:13Z",
-          "embed_url": "https://www.expressen.se/nyheter/sverige/ex-pastor-tog-kontroll--over-flicka-doms-for--30-valdtakter-mot-barn/",
+          "title": "Soldaten inifrån Putins krig: De flesta försvinner",
+          "summary": "”Mika” tjänstgjorde vid Rysslands frontlinje i ett år. Nu avslöjar han korruptionen och utpressningen som präglar Putins krig.",
+          "body_text": "”Mika” tjänstgjorde vid Rysslands frontlinje i ett år. Nu avslöjar han korruptionen och utpressningen som präglar Putins krig. – Läget är mycket dåligt. Det är många som dör, säger han till The Independent . Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Efter 18 månader av hot, våld och korruption i Vladimir Putins led deserterade ”Mika” från kriget i Ukraina. Nu berättar han för Independent om livet vid fronten och hur unga ryska män luras med sina liv som insats. Mika, som egentligen heter något annat, blev rekryterad i hemstaden i västra Sibirien i början av 2025. Han hade då blivit av med sitt jobb och hade ekonomiska problem. – En rekryterare kontaktade mig och erbjöd mig ett arbete i närheten av mitt hem. De sa att jag skulle få vara nära min familj och bo hemma, men att jag var tvungen att skriva under ett kontrakt. Det var mitt livs största misstag. Jag skrev under kontraktet, säger Mika. Mika placerades inom Rysslands ”obemannade styrka” som drönarsoldat. Ett privilegium som endast tilldelas ostraffade ryssar. Men kort efter inryckning berättar Mika att utpressning startade. Soldaterna tvingades betala stora summor för förnödenheter som mat och medicin. Men också för materiel som behövdes i kriget. Gjorde de inte det hotades de med att skickas till ”köttkvarnen” vid frontlinjen där 30 000 ryska soldater dör varje månad. Mika tvingades betala stora summor. Det slutade med så mycket som 60 000 dollar, motsvarande en halv miljon svenska kronor. Han engagerade också sig själv i utpressningen för att slippa tjänstgöring vid fronten. – Jag betalade för att slippa skickas till frontlinjen, till det allra farligaste området. Men när pengarna tog slut och det var en allvarlig brist på soldater skickade de dit mig ändå, säger han.",
+          "url": "https://www.expressen.se/nyheter/varlden/soldaten-inifran-putins-krig-mitt-storsta-misstag/",
+          "image_url": "https://static.bonniernews.se/images/24/df/24df15a98cde4278839e8b4d5a3e64f8/16x9/original.png",
+          "published_at": "2026-12-27T03:35:14Z",
+          "embed_url": "https://www.expressen.se/nyheter/varlden/soldaten-inifran-putins-krig-mitt-storsta-misstag/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4213,20 +4213,20 @@
           "sort_order": 6
         },
         {
-          "id": "5a14920177d5",
+          "id": "bf4802f63b6e",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "90 minuter kan förklara varning",
-          "summary": "Stubbs telefonsamtal med Putin under hösten kritiserades av statsminister Ulf Kristersson (M). Nu pekas det ut som en orsak till att Ryssland varnade Finland för sin kryssningsrobot – när den befann sig 20 mil från gränsen, av WSJ. Enligt tidningen kan samtalet ha förhindrat en potentiell katastrof.",
-          "body_text": "Stubbs telefonsamtal med Putin under hösten kritiserades av statsminister Ulf Kristersson (M). Nu pekas det ut som en orsak till att Ryssland varnade Finland för sin kryssningsrobot – när den befann sig 20 mil från gränsen, av WSJ. Enligt tidningen kan samtalet ha förhindrat en potentiell katastrof. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Den 27 oktober talade Finlands president Alexander Stubb och Norges statsminister Jonas Gahr Støre med Rysslands president Vladimir Putin i ett 90 minuter långt telefonsamtal. Under samtalet diskuterades olika vägar att avsluta Rysslands anfallskrig mot Ukraina och hur säkerheten i Östersjöområdet ska tryggas, enligt vad som rapporterats. Samtalet uppges ha förberetts med hjälp av Ukraina och USA inför trepartsförhandlingarna mellan Ukraina och Ryssland i Abu Dhabi, där USA fungerade som medlare. Men några som togs på sängen av samtalet var Danmarks statsminister Mette Frederiksen, som kritiserade Stubb och Støre för att ”inte ha koordinerat med oss andra”, och Sveriges statsminister Ulf Kristersson. – Min bild är att alla vill ha fred utom just Putin. Jag har rätt låga förväntningar på den här sortens samtal, sa Ulf Kristersson till DN . Nu pekas telefonsamtalet ut som en orsak till att flygledningscentralen i Sankt Petersburg trots allt varnade Finland för kryssningsroboten när den befann sig cirka 200 kilometer från gränsen, i en text publicerad av Wall Street Journal , som skriver att ”Moskvas varning verkar ha varit ett resultat av överenskommelsen” om att minska eskaleringen som slöts mellan Stubb, Støre och Putin. ”WSJ avslöjar inte om påståendet är baserat på redaktionens egen analys eller på intervjuer med regeringskällor”, konstaterar finska Iltalehti i en nyhetstext. Roboten var enligt finska myndigheter lastad med sprängmedel och på väg mot en finsk vapendepå innan den sköts ner av finska stridsflyg. En nästan oundviklig militär eskalering av Rysslands konflikt med Nato och en möjlig triggning av alliansens artikel 5, som reglerar att en attack mot ett medlemsland ska ses som en attack mot samtliga Natoländer, kunde därmed undvikas.",
-          "url": "https://www.expressen.se/nyheter/varlden/ryska-varningen-efter-stubbs-samtal-med-putin/",
-          "image_url": "https://static.bonniernews.se/images/c9/3b/c93b77afbdc242b7a6c51b95d35c7022/16x9/original.png",
-          "published_at": "2026-12-26T08:03:27Z",
-          "embed_url": "https://www.expressen.se/nyheter/varlden/ryska-varningen-efter-stubbs-samtal-med-putin/",
+          "title": "Varnar om Trump: ”Misslyckande”",
+          "summary": "För att republikanernas nästa presidentkandidat ska ha en chans att vinna krävs en sak: Att Trump får dissen. Det förutspår Maga-avhopparen Marjorie Taylor Greene i en podd-intervju. – Han har varit ett totalt misslyckande, säger hon.",
+          "body_text": "För att republikanernas nästa presidentkandidat ska ha en chans att vinna krävs en sak: Det förutspår Maga-avhopparen Marjorie Taylor Greene i en poddintervju. – Han har varit ett totalt misslyckande, säger hon. Ljuduppspelningen är AI-genererad. Felaktigheter kan förekomma. Donald Trump får inte ställa upp som presidentkandidat en tredje gång – och det är oklart vem som kommer att efterträda honom som republikanernas ledare. Enligt den tidigare kongressledamoten Marjorie Taylor Greene är dock en sak säker: nästa kandidat borde inte hålla Trump om ryggen. – Tänk dig att du är en republikansk kandidat som ställer upp i valet 2028, då är Trumps stöd det sista du vill ha. Han är extremt skadlig, säger hon i en intervju med den konservativa podcastvärden Owen Shroyer, enligt The Hill . Då Trump är president och republikanernas ledare kommer partiet att pressa nästa kandidat att stötta Trump, enligt Greene. Det smarta vore dock att ta avstånd från Trumps impopulära politik innan det är för sent, menar hon. – Man borde vara kritisk mot presidenten, för han har varit ett totalt misslyckande. Mellanårsvalet var en enda gigantisk vedergällning mot honom och republikanernas misslyckanden. Så jag tror att 2028 blir fullständigt förrädiskt, säger hon. Även om Trump fortfarande är en av de mest populära personerna bland republikanska väljare har det uppstått sprickor i partiet i viktiga frågor såsom Irankriget och hanteringen av fallet med den dömde sexförbrytaren Jeffrey Epstein. Revan mellan Greene och Trump startade i fjol. Hon kritiserade Trumps fokus på utrikespolitik och förespråkade att Epsteinhandlingarna skulle släppas.",
+          "url": "https://www.expressen.se/nyheter/varlden/varnar-republikanerna-dumpa-trump/",
+          "image_url": "https://static.bonniernews.se/images/cb/29/cb298c0109114c23a35bfc5f501ee4cc/16x9/original.png",
+          "published_at": "2026-12-26T21:49:29Z",
+          "embed_url": "https://www.expressen.se/nyheter/varlden/varnar-republikanerna-dumpa-trump/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4237,20 +4237,20 @@
           "sort_order": 7
         },
         {
-          "id": "e82d25f50cf6",
+          "id": "f272e3c5c708",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Världen I dag 04.35 Soldaten inifrån Putins krig: Mitt största misstag",
+          "title": "Sverige I dag 10.22 Hanna, 22, leder flyg: ”Det känns väldigt coolt”",
           "summary": "",
           "body_text": "",
-          "url": "https://www.expressen.se/nyheter/varlden/soldaten-inifran-putins-krig-mitt-storsta-misstag/",
+          "url": "https://www.expressen.se/nyheter/sverige/hanna-22-leder-flyg-det-kanns-valdigt-coolt/",
           "image_url": "",
           "published_at": null,
-          "embed_url": "https://www.expressen.se/nyheter/varlden/soldaten-inifran-putins-krig-mitt-storsta-misstag/",
+          "embed_url": "https://www.expressen.se/nyheter/sverige/hanna-22-leder-flyg-det-kanns-valdigt-coolt/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
@@ -4261,20 +4261,20 @@
           "sort_order": 8
         },
         {
-          "id": "feec75c18e11",
+          "id": "a63e694e3e2e",
           "source_id": "expressen-senaste",
           "source_name": "Senaste nytt",
           "provider": "Expressen",
           "category": "Senaste",
           "surface": "newsroom",
           "source_kind": "story",
-          "title": "Världen I dag 03.36 Splittringen i partiet: ”Populistiskt uppror”",
+          "title": "Sverige Minuspriser på el i söder – billigare än i norr",
           "summary": "",
           "body_text": "",
-          "url": "https://www.expressen.se/nyheter/varlden/splittringen-i-partiet-populistiskt-uppror/",
+          "url": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr/",
           "image_url": "",
           "published_at": null,
-          "embed_url": "https://www.expressen.se/nyheter/varlden/splittringen-i-partiet-populistiskt-uppror/",
+          "embed_url": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr/",
           "play_mode": "page_iframe",
           "article_type": "text",
           "tags": [
